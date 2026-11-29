@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "label": "11/29（日）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-11-29.html",
+  "verdict": "選後第一個早上，開票結果已經比選前規則更重要。國民黨守住台北、新北，蔣萬安連任，台中失守；導言並寫核能公投逾七百萬同意票通過，經濟部要依「三原則」處理核三重啟——原則內容還沒展開，卻已經被寫成選後政策角力的起點。雲林以 173 票定勝負、對手要求驗票，提醒地方選舉一樣膠著。科技這邊，真正新的風險不在又出現一次的 Search for Agents 或 Warp 訪談，而在信任：Tim Sweeney 把「悄悄降低模型能力」稱為蓄意破壞；Hugging Face 上的惡意 GGUF 模型據報已害 2,400 人，說明權重檔不能再當純資料。PocketBase 要離開 GitHub，理由還不清楚。（以上是我的分析觀點。）",
+  "learned": "開票筆記先寫確認的結果和還沒收束的程序（驗票、原則未說明的政策）。看 AI 工具時，要同時問模型會不會被悄悄換掉、以及你下載的權重會不會像執行檔一樣被利用。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "📦",
+      "headline": "模型檔也要當執行檔來掃：惡意 GGUF 已在 Hugging Face 害 2,400 人",
+      "analysis": "安全研究團隊 malspark.com 披露，攻擊者把惡意程式碼藏進上傳到 Hugging Face 的 GGUF 格式模型檔，目前已知造成 2,400 名使用者受害（HN 249 讚、81 則留言）。討論的重點是：開發者長期把模型權重當成「純資料」，不像對待執行檔那樣掃描，於是供應鏈多了一個較少被檢查的入口。這不是昨天 Convex skill 把 app 構想送到遠端的續報，也不是 11/27 下載清單誘導助理執行惡意程式，但同屬「你以為安全的檔或工具，其實會做別的事」。",
+      "view": "我覺得這則該留下的是掃描邊界，不是再寫一次開源平台很危險。權重檔一旦被載入，行為可能和執行檔一樣有後果；還把它當純資料，就是防禦範圍沒跟上使用方式。和 Convex 那則對照很有用：一個是官方 skill 在你不知情時把構想送走，一個是第三方模型檔在你載入時跑了別的東西——都該在安裝或下載前能被檢查，但不要收成同一事件。",
+      "lesson": "下載或載入第三方模型時，要把檔案當成可能被執行的物件來掃描與驗證來源，不要只信副檔名或平台頁面。",
+      "threads": [
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（惡意 GGUF 模型）",
+          "href": "https://news.ycombinator.com/item?id=50676752"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-28",
+          "id": "i1"
+        },
+        {
+          "date": "2026-11-27",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🔻",
+      "headline": "「悄悄降低模型能力就是蓄意破壞」：被點名的是不可驗證，不是某一則官方公告",
+      "analysis": "Epic Games CEO Tim Sweeney 的推文登上 Hacker News 首頁（566 讚、221 則留言），主張 AI 廠商在未告知使用者的情況下悄悄降低模型能力（例如量化、限流），等同「蓄意破壞」。討論延伸到：開發者與企業在無法驗證模型版本與效能是否一致時，仍把產品建立在第三方 AI API 上。摘要沒有指明特定服務；這是觀點與產業信任論戰，不是某家公司已承認的降級公告。",
+      "view": "我覺得這則該接到「模型會過期、會被換掉」那條線上，但不要寫成又發生了一次已證實的降級。過去幾週記的是公告退役、別名換底層、回歸測試；今天問的是：如果對方根本不公布，你要怎麼知道手上的 API 還是不是同一個模型。在沒有產品名稱與測量之前，先把「不可驗證」留下來，比把「蓄意破壞」當成事實有用。",
+      "lesson": "依賴第三方模型 API 時，要有辦法核對版本與基準表現；只有廠商自己的型號名稱，不夠用來判斷能力有沒有被悄悄改過。",
+      "threads": [
+        "model-lifecycle",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（Sweeney 談靜默降級）",
+          "href": "https://news.ycombinator.com/item?id=50678901"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "🗳️",
+      "headline": "開票之後：雙北守住、台中失守，公投過關把政策題交給明天",
+      "analysis": "2026 九合一於 11/28 投票，本日統整開票結果：國民黨守住台北、新北，蔣萬安連任台北市長、李四川當選新北市長，傳統票倉台中失守；民進黨台北市長候選人沈伯洋承認敗選。分區導言（不是 Top 3 單篇正文）寫同日核能公投在超過七百萬張同意票下闖關成功，經濟部回應將依三原則處理核三重啟，並稱這為選後政策角力埋下伏筆；雲林縣長由劉建國以 173 票之差勝出，張嘉郡陣營已要求驗票。導言未展開「三原則」的具體內容。",
+      "view": "我覺得選後第一天最該分開記的是已經確認的當選、還在進行的程序，以及還沒寫清楚的政策。蔣萬安連任、雙北與台中的版圖，是開票結果。雲林 173 票與驗票，是尚未收束的程序。核三公投過關後經濟部要依三原則處理重啟，目前只知道有原則、不知道是哪三條——這正是「選後政策」該開始追、但還不能寫成已定方案的地方。2028 卡位是分析，不是宣布參選。",
+      "lesson": "選後筆記先把當選、未定的驗票或重啟條件分開寫；政策原則如果還沒展開，就標成待確認，不要提前寫成方案。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（22 縣市長開票結果）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12NHBNZ1o1Q2gzQlRuWmFqT1lIS0tsVHcwNElCRmpuVmF6SHlSNGNENlFxYmlONDl5WlZrcW9VbU9GWHg5QS1zQWNPWlJpYkdVT2UwZkFCU0toNnlSY0JjNENn?oc=5"
+        },
+        {
+          "title": "Google News（蔣萬安連任／沈伯洋敗選）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sTHhJb2Y4RHY3OXg1Ml9kVzA3alBkcnZLbUU3a2RES1ZFcWlOTlpoa3ViQW5OUTllS2Y1VFF2ZlBfTUdqU3cyM0JPSkllaTAwYWNZQWdnYnVsek1SMG5sUFV3?oc=5"
+        },
+        {
+          "title": "Google News（國民黨守雙北失台中）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wMk12aEctc2FGSEIza3lsMUVfUVA0TzdoSDNCQ0FxZTdnVnpCekMzRE4zZ0IweGwwWVEyWnlYdjlXN3R0WGxwQWRTNUNlejVIRlY1enJwQmVRQUZOZUlB?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-28",
+          "id": "i6"
+        },
+        {
+          "date": "2026-11-27",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "icon": "🌿",
+      "headline": "PocketBase 要離開 GitHub，理由還不在摘要裡",
+      "analysis": "輕量級開源後端專案 PocketBase 在 GitHub issue #7872 宣布即將把專案遷離 GitHub（HN 78 讚、36 則留言）。摘要沒有提供遷移的具體理由與目的地平台。同日 Show HN 出現 Zabaca 的 Peat：一個基於 Neon 無伺服器 Postgres 架構、支援 Postgres 18／19 的分支，討論度還很低（10 讚、0 則留言）。兩則都是社群對託管平台與官方發布節奏的反應，不是同一件事。",
+      "view": "我覺得 PocketBase 這則現在只能記「要離開」，不能發明為什麼離開、要去哪裡。開源專案搬平台的原因通常要等作者自己說。Peat 則是典型的 Show HN：方向清楚、熱度還不夠支撐大結論，留下「有人在跟 Neon 的發布節奏分道」就夠了，不必為它建一間公司。",
+      "lesson": "看到「遷離平台」或「官方專案的分支」時，先記宣布了什麼、摘要還缺什麼；理由不清楚就標待確認，不要用常見動機去補。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（PocketBase 遷離 GitHub）",
+          "href": "https://news.ycombinator.com/item?id=50682659"
+        },
+        {
+          "title": "Show HN（Peat）",
+          "href": "https://news.ycombinator.com/item?id=50682897"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🧱",
+      "headline": "A14 生態系就緒：設計可以開始，量產還沒被這則宣布",
+      "analysis": "據外媒報導，台積電在 2026 年歐洲開放創新平台（OIP）生態系研討會上宣布，1.4 奈米級 A14 製程生態系已準備就緒，推出 0.9 版設計套件（PDK），並與兩大 EDA 廠完成驗證。這代表晶片設計公司可以用經過驗證的工具鏈，開始在 A14 上做電路設計與驗證。來源是外媒轉述，官方原文未附在本則。軟體工程導言另外提到 Google 與聯發科推進下世代 TPU 的客製化 HBM5 基礎晶片，但今日 Top 10 沒有對應條目，這裡不展開。",
+      "view": "我覺得這則的邊界很清楚：就緒的是設計生態系與 0.9 版 PDK，不是量產時程或產能數字。把它寫成「A14 要量產了」會超過資料。外媒轉述也要留在句子裡，等官方或第一手稿再對一次。",
+      "lesson": "先進製程消息要分開記「設計套件能否開始用」和「是否已能量產」；只有 PDK 與 EDA 驗證，還不是產能宣布。",
+      "threads": [
+        "semi-capacity"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（台積電 A14 生態系）",
+          "href": "https://finance.technews.tw/2026/11/28/tsmc-announces-a14-process-ecosystem-is-ready/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i6",
+      "icon": "📉",
+      "headline": "大盤收紅、櫃買重挫：撐盤的是權值股，不是市場全面回穩",
+      "analysis": "台股大盤表面收紅，櫃買指數卻重挫逾 1.4%。分析師陳嘉偉指出，僅靠少數權值股撐盤，市場內部結構脆弱，外資仍持續賣超台積電等權值股，並警示下一波修正可能更劇烈。這是分析，不是官方統計全文。",
+      "view": "我覺得這則該留下的是結構，不是再預測下一次崩跌。昨天美股 AI 股才寫過一週反彈，今天台股出現「指數紅、櫃買綠」，正好提醒：看大盤顏色不夠。外資賣超台積電如果只出現在分析師口述，先當觀察點，不要寫成已核對的買賣超表。",
+      "lesson": "讀台股時把大盤、櫃買和權值股買賣超分開看；指數收紅不足以證明內部結構已經穩下來。",
+      "threads": [
+        "tw-macro",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "Google News（台股大盤與櫃買分化）",
+          "href": "https://news.google.com/rss/articles/CBMikANBVV95cUxPX3BpYzY2YjlzYlhQMkZtVnFmYXp1MGdmckJ0SWh4LWtELWRCM0dNQTl0bFdYeTB0VkFmTUZ0ZDVYNWd0cXFrZ29SS2Z3NDRPUV9hV3JMR0w5SEhVSFNUbjh5Y0pka2pOZmJTUXQ2QUoyRmJZUEdxQ1J4ODV1OTgyUDV1VEVzLTBobGdaSkhoTmJheGwwRnRFaHRJYnBXOS0zT3lqX1JLTHlfWndjZUlSQXltSmh6emlGMXdIS2hUbW5ZdXdlLWVVdFAtdmRoMGZtenhpRnVXSjZRbmdRZjd6ZjZuQ0F6bjA3eEZMejkwamNBODhfaEJicWwzT1hxSWotWGJFTEM0cUNKYW4xN2syTDJhV2JlcllCY2VvN0ZzNHhNeXAyWTc2UHN5bElSTHZNaVRZeU14SjJGXzBYU3M4UkplR0RqY25VLTlwb0oyRnd5QlNZeHR4UHA3Y0VhekNNQXE2U2ZMQ3R4R1Jaam9VY2s4cWVIMndfMWxIN3pQWmRaazg2VGk2S0pnZTdfRmJT?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-27",
+          "id": "i4"
+        },
+        {
+          "date": "2026-11-26",
+          "id": "i5"
+        }
+      ]
+    }
+  ]
+}
