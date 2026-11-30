@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-30",
+  "label": "11/30（一）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-11-30.html",
+  "verdict": "週一早上最容易被寫成「Anthropic 已經上市、市值快到 1.5 兆」的句子，我只把它當 11/30 記下的報導，不拿來結清仍開著的 S-1、最終定價與掛牌細節；完成日還和既有的 11/19 掛牌對不上。真正新的壓力在模型和資料怎麼被對待：論文說一次權重操作就能給視覺語言模型裝後門；作者們則指控輝達用 BitTorrent 播種盜版書並與 Adobe 共享——那是指控，不是判決。資安上，近 20 億筆帳密躺在公開資料庫，調查又說六成上班族拿公司 AI 訂閱辦私事。選後政策上，公投同意票被寫成 743 萬，「三原則」卻還是沒展開。Search for Agents、iOS 28 通知改版則是舊文重登。（以上是我的分析觀點。）",
+  "learned": "後續報導可以補時間軸，但不自動把舊的待追事項劃掉。模型檔要問它會不會被改、會不會被當執行檔；選後政策要分開記已經公布的票數，和還沒寫清楚的執行原則。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "📈",
+      "headline": "報導寫 11/20 完成 IPO、市值直逼 1.5 兆：先記這則，不拿來結清舊帳",
+      "analysis": "TechNews（11/29）寫 Anthropic 於 11 月 20 日完成首次公開發行，上市後市值直逼 1.5 兆美元，並與 Sam Altman 領軍的 OpenAI 在公開市場對決；競爭被寫成從技術路線延伸到誰能說服華爾街。既有筆記已記 11/19 那斯達克掛牌、首日完全稀釋估值一度約 2 兆美元，以及 11/28「估值據報重返上市前水準」。完成日與市值口徑都不一致。S-1 文件生效、財務數字與最終定價等待追事項，不因這則報導結清。",
+      "view": "我覺得這則最容易被誤用成「所以上市那章結束了」。日報習慣用一個整數和一個完成日把故事收束，但我們已經有另一個掛牌日、另一組估值，也還有沒對上的文件細節。正確的做法是把 11/30 這則表述標上日期、和舊紀錄並放，而不是用新數字去覆蓋舊的待追清單。OpenAI 被拿來當對照組，也只是這篇的敘事，不是兩家同時發布的對決聲明。",
+      "lesson": "遇到「已經完成 IPO、市值是多少」的後續稿，先對既有日期與口徑；對不上就並記，不要用新報導去結清還沒核對完的文件與定價。",
+      "threads": [
+        "anthropic",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（Anthropic IPO 與公開市場對決）",
+          "href": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-28",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🕳️",
+      "headline": "一次改權重就裝上後門：模型供應鏈的檢查，不能只掃「檔裡有沒有藏程式」",
+      "analysis": "arXiv 論文 TrojanMaxxing 展示：直接在權重空間做一次「編程」，就能在視覺語言模型（VLM）裡植入後門，不必用大量毒化資料重新訓練（HN 182 讚、67 則留言）。這大幅降低傳統後門攻擊的資料與運算門檻。它不是昨天 Hugging Face 上惡意 GGUF 已害 2,400 人的續報：昨天是把惡意程式藏進權重檔，今天是改權重本身。兩邊都指向模型檔不能再當純資料，手法不同。",
+      "view": "我覺得這則該留在供應鏈檢查的清單上，而不是寫成「後門已經在市面上大爆發」。論文證明的是門檻變低，不是統計感染規模。和 GGUF 那則放在一起看，掃描會有兩個問題：檔案是不是被塞了可執行的東西，以及權重有沒有在你下載之後、或在你下載之前被改過。只做其中一項，防禦範圍就不完整。",
+      "lesson": "檢查第三方模型時，除了掃檔案是不是被夾帶惡意程式，還要問權重本身有沒有被一次性改寫；「沒有重訓」不再等於「沒有被動手腳」。",
+      "threads": [
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（TrojanMaxxing）",
+          "href": "https://news.ycombinator.com/item?id=50689903"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-29",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "📚",
+      "headline": "作者們告的是播種盜版書，而且把 Adobe 也寫進同一份指控",
+      "analysis": "多名作者在訴狀中指控 NVIDIA 透過 BitTorrent「播種」盜版電子書以訓練 AI 模型，並將這些資料集與 Adobe 共享（HN 289 讚、79 則留言；原文出處 TorrentFreak）。摘要沒有法院、案號，也沒有兩家公司的回應。若指控成立，會再為訓練資料著作權訴訟添一樁，但今天只能先記「有這樣的指控」。",
+      "view": "我覺得這則要抵抗兩種寫法：一種是直接寫成輝達已經用盜版書訓練、Adobe 已經收下；一種是因為還沒判決就略過不記。訴狀本身是可以進時間軸的事實，結論不是。Adobe 出現在共享對象裡，也值得單獨立一筆，免得之後只剩「又是 NVIDIA 的版權新聞」。",
+      "lesson": "訓練資料訴訟先分開記指控內容、被點名的各方，以及尚未出現的回應與判決；不要把「訴狀怎麼寫」寫成「法院怎麼判」。",
+      "threads": [
+        "ai-copyright"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（作者指控 NVIDIA 與 Adobe）",
+          "href": "https://news.ycombinator.com/item?id=50689389"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "🔑",
+      "headline": "近 20 億筆帳密躺在公開庫裡；公司 AI 訂閱則被拿去辦私事",
+      "analysis": "ExpressVPN 研究團隊發現一個未設防的公開資料庫，內含近 20 億筆帳密，推測由竊資軟體（info-stealer）從受感染裝置蒐集而來，帳密填充（credential stuffing）風險上升（HN 176 讚）。同日調查指出，61% 上班族會用公司付費 AI 訂閱處理私事；企業一面砍 AI 預算，一面可能在員工離職時把帳號與知識庫一起帶走。後者與「把資料貼進未核准的外部工具」相關，但不是同一種影子 AI。",
+      "view": "我覺得這兩則該並放，是因為它們都在問治理有沒有跟上使用方式。公開資料庫是已經發生的暴露；61% 是使用行為的調查，還不是一則已證實的外洩事故。不要把調查寫成「企業已經因此大規模失竊」，但也不要只盯著 20 億這個數字，而忽略公司正式開給員工的 AI 座位，正在變成私人工具。",
+      "lesson": "憑證外洩要當成立即的填充風險來處理；企業 AI 則要另外問：正式訂閱被拿去幹嘛、離職時帳號和知識庫會不會一起走。",
+      "threads": [
+        "platform-sec",
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（近 20 億筆憑證外洩）",
+          "href": "https://news.ycombinator.com/item?id=50690043"
+        },
+        {
+          "title": "TechNews（61% 用公司 AI 訂閱辦私事）",
+          "href": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-28",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "🛠️",
+      "headline": "€1 的信箱賣不成，failover 也一樣：沒被日常用到的機制，出事時往往不靈",
+      "analysis": "Hacker News 當日最熱是〈Why I can't sell you a €1 email inbox〉（612 讚、296 則留言）：垃圾郵件防禦、IP 信譽與濫用申訴的長期成本，遠超過儲存空間，低價信箱難以規模化打平。同日兩則維運文章主張，容錯移轉（failover）若長期不演練，配置漂移與過期 runbook 會讓真正故障時失靈；家庭則應共用一組 2FA 備援碼，避免唯一持有人失聯時共用帳戶被鎖死（334 讚、266 讚）。",
+      "view": "我覺得這三則看起來不像「今天的大新聞」，但正好拿來校正同一天的估值敘事。信箱賣不到 1 歐元，不是因為硬碟貴，是因為防禦和信譽是持續要付的帳。Failover 和家庭 2FA 也是同一類教訓：備援如果只存在文件裡，就不算備援。它們不需要被寫成新產品發布，只要留下「成本在運維、可靠性在演練」。",
+      "lesson": "評估一個看起來很便宜的服務，或一套很少切換的備援，都先問日常誰在付防禦成本、這套機制上次是什麼時候真正跑過。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（為何沒有 €1 信箱）",
+          "href": "https://news.ycombinator.com/item?id=50690685"
+        },
+        {
+          "title": "Hacker News 討論（failover 要常演練）",
+          "href": "https://news.ycombinator.com/item?id=50689816"
+        },
+        {
+          "title": "Hacker News 討論（家庭共用 2FA 備援碼）",
+          "href": "https://news.ycombinator.com/item?id=50687538"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i6",
+      "icon": "⚡",
+      "headline": "同意票被寫成 743 萬了，「三原則」還是沒展開",
+      "analysis": "報導稱與地方選舉同步舉行的第四次核電公投，以 743 萬同意票通過「廢除非核家園」，並寫這是歷次核能公投新高；行政院回應將依三原則審慎處理後續能源配比調整。可對照 11/29 分區導言的「逾七百萬同意票」、經濟部依三原則處理核三重啟——票數更具體，原則內容仍未說明，「廢除非核家園」與「核三重啟／公投第 22 案」的條文關係也未在本則交代。同日另有外媒觀察選後版圖，以及國民黨痛失六縣市後要求主席鄭麗文下台的聲浪。",
+      "view": "我覺得選後第二天最有用的，是把已經寫出來的數字，和仍然空白的執行條件分開。743 萬可以進時間軸；「三原則」昨天就出現、今天換行政院和「能源配比」再講一次，還是沒有三條是什麼，就不能寫成政策已經定案。黨內要求主席下台是選後整合壓力，不是已經發生的辭職。",
+      "lesson": "公投後續先記票數與官方是否回應；若只重複「將依原則處理」、沒有原則內容，就繼續標待確認，不要提前寫成能源方案。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（743 萬票與廢除非核家園）",
+          "href": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPM1B4SG8wNlVpejZJb0dpY05COUE2emlHQkE3VDFGdEpvSFFwM0k1bDBhWnBYRi0wblVtak1tWnBzcWNjek5ZYmJBRFNHRjVTUVNoZnBmV1YxYThKVWlhWXdtMXpRbUVlSmppSVBPMVZFWm1Udi1RbUNwM09MLV8wdmR1eVdYczhEUDAyM3VDZDNsdjhOVEZ0N29wMzRRRGNXY3BTdHh5YldYSFpKNTlqQ19ydzczV1Zvck9aTmZONW9FbXMxelRLTjJzaU84NGs4Yy1CZVJQX2pLekpHYkUxWF9lOVZJcEtJd0htdHF3cFZuQ0FicjVJQTAwc1E3ajlGVUQxd1ZJdVlSbi03U3FPeXlUenc3bU1QRjhxdXB3VmpGR1FQdjNfRzJpMmk2Q3JPRWY5eTNydlpldFBUS0tRUWFvSm5MS2Fwcy1JaXBzd2wxWk5qUFhyeXhkRmlTQ2tDMVcxQkVuTWhSNVFGUUZTYno5NUdJU1lfMjJuYWE4ZWxGdw?oc=5"
+        },
+        {
+          "title": "Google News（國民黨選後檢討）",
+          "href": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSbUp5STBYNUlOdDBLSzNSazlTRWdJRHhYNy0tOU5vVzkyX3h4LW5QdnFTWkg1N2VkZkRCRHExTWZSWDR4N2d5SNIBTEFVX3lxTE1sZmI1dGpIZnpmZ3Z0TElIZU9SWVZFb2RhWnBKWjRWQ284SGFjbDRHbjhVZnV6bU1DN3QwQWVsaUpDcVV1QzMwelpQNXY?oc=5"
+        },
+        {
+          "title": "Google News（外媒看九合一與 2028）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1dU9ORVc2TFBxelpPc2paRFVFZExrSjhONC1rZkd5ZHp0U1ZwUGx1Y1JpVExwalFiSVprVGZ0TmRKclFvR0hkZ0cwVE5SemwwT3JIcllzODRQNjBvTUhv?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-29",
+          "id": "i3"
+        }
+      ]
+    }
+  ]
+}
