@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-01",
+  "label": "12/01（二）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-01.html",
+  "verdict": "週二這份統整，開頭又是 Search for Agents 和 Warp 軟體工廠——兩則都是已記過的原文，不要寫成今天才發布。真正新的 agent 新聞，是一篇把各家 coding agent harness 攤開比較的圖解。資安與維運則很具體：Mythos 5.2 進了 AWS GovCloud，讓美國公務機關能在隔離環境裡掃自己的系統；英國航空機上 WiFi 全天掛掉，只因為 SSL 憑證過期，正好接上昨天「failover 要常演練」；另有研究公開 ARTEX 的完整攻擊鏈到 RCE。台灣這邊，商周寫台灣拿到最低 15% 關稅、半導體暫躲過，但還不能拿來結清上週「尚未見正式公告」的待確認。公投過關後，核二、核三重啟被寫成可能，三原則卻還是沒展開；雲林驗票又傳出名冊和空白票不見了。（以上是我的分析觀點。）",
+  "learned": "舊文重登可以當背景，但不能當成新事實。備援和憑證輪替一樣，沒有被日常跑過，就還不算備援。選後政策與關稅都要分開記「報導已經寫出的數字或可能性」，以及「官方原則或正式公告仍缺的那一截」。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🧰",
+      "headline": "Search for Agents 又來了；今天新的是把 agent harness 攤開比較",
+      "analysis": "Cloudflare「Search for Agents」（一鍵索引、可被探索的搜尋 API、原生 HTTP QUERY）與 Warp Factories 訪談（factory as code、agent trace）再次出現在今日統整，但網址與先前相同，分別已在 11/26、11/27 記下，沒有新的功能細節。Search for Agents 卡片日期 11/25、曾被寫成「今天發布」的待確認也仍未解消。真正新的是 Hacker News 上的〈A Visual Guide to Agent Harnesses〉（142 讚、20 則留言）：以圖解比較各家 AI coding agent 如何組織工具呼叫、上下文管理與回饋迴圈。可對照 11/26：同一套 Gemini 4 Neon，成績會隨外部 harness 明顯波動。",
+      "view": "我覺得今天最不該犯的錯，就是把導言裡的「agent 正在進入軟體交付」寫成兩則產品發布。那兩則已經巡迴好幾天了。值得留下的是 harness 本身成為可以比較的對象——不是模型又發表了什麼，而是執行環境怎麼被搭起來。11/26 已經用分數證明 harness 會改變評測結果；今天只是把這個結構畫出來。",
+      "lesson": "看到 agent 基礎設施新聞，先核對是不是同一篇舊文；真的新的話，問它比較的是模型，還是模型外面的 harness。",
+      "threads": [
+        "agent-infra"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（A Visual Guide to Agent Harnesses）",
+          "href": "https://news.ycombinator.com/item?id=50702171"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-26",
+          "id": "i3"
+        },
+        {
+          "date": "2026-11-26",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "✈️",
+      "headline": "英國航空的機上 WiFi 全天掛掉，原因是憑證過期",
+      "analysis": "英國航空的機上 WiFi 服務整天故障，原因是提供服務的 SSL 憑證過期，乘客連線被瀏覽器判定不安全而無法使用（HN 183 讚、103 則留言）。討論把這起事故視為憑證輪替自動化失靈的典型案例。這正好接上 11/30「failover 若長期不演練，配置漂移與過期腳本會讓真正故障時失靈」——這次過期的不是 runbook，是憑證。",
+      "view": "我覺得這則不需要再寫成航空公司的獨特笑話。它證明的是：輪替如果只存在日曆上、沒有被系統真正執行並發出警報，第一次被發現就會是全天停擺。昨天講演練，今天給了一個不必發明情節的例子。誰過期不比「為什麼沒有在過期前被擋下來」重要。",
+      "lesson": "備援和憑證輪替都要問上次是什麼時候真正跑過、失敗時誰會收到警報；沒有被日常用到的機制，出事時往往不靈。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（英國航空 SSL 憑證過期）",
+          "href": "https://news.ycombinator.com/item?id=50703573"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-30",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "🏛️",
+      "headline": "Mythos 5.2 進了 GovCloud：公務機關要掃的是自己的系統",
+      "analysis": "Mythos 5.2 現已能在 AWS GovCloud 環境中執行，讓受合規與網路隔離限制的美國公務機關資安團隊，也能用它來尋找自身系統中的漏洞。Mythos 5.2 本身已在 11/10 作為 Anthropic 給通過驗證組織的模型出現；今天新的是部署環境（GovCloud）與使用場景（公部門防禦者掃自己的系統），不是又發布一個新模型版本。",
+      "view": "我覺得這則該記的是「誰可以在哪裡用它、拿它來找誰的漏洞」，而不是再寫一次 Mythos 很強。GovCloud 解決的是合規與隔離，讓公部門不必把系統暴露到一般商業雲才能用這類工具。句子裡的「自身系統」也很重要：這是給防禦者的用途，不要自動寫成攻擊工具擴散。",
+      "lesson": "追資安模型的後續時，要分開記模型能力、它被允許跑在哪個隔離環境，以及官方說的使用對象是防禦還是攻擊。",
+      "threads": [
+        "ai-security",
+        "anthropic"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（Mythos 5.2 於 GovCloud）",
+          "href": "https://news.ycombinator.com/item?id=50701430"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "📝",
+      "headline": "ARTEX 的攻擊鏈被公開寫出來了，筆記只記這件事本身",
+      "analysis": "安全研究者在部落格中詳述如何在名為 ARTEX 的系統裡逐步串連漏洞，最終達成遠端程式碼執行（RCE），並公開完整攻擊鏈與思路（HN 76 讚、10 則留言）。11/16 Cloudflare 曾分享對 ARTEX 等「AI 編排滲透測試平台」的第一線觀察；名稱相同，本則沒有再確認是否同一套系統，只並記。這不是要把攻擊步驟再抄一遍。",
+      "view": "我覺得這則的分寸是：研究被發表、攻擊鏈被公開，這是可以進時間軸的事實；步驟本身不必、也不該寫進每日筆記或洞察。若它和 11/16 觀察的是同一套平台，意義是「被討論過的攻防工具，現在有完整利用路徑被寫出來」；若不是，也不要用名稱相近去合併成同一事件。",
+      "lesson": "遇到公開漏洞利用鏈的研究，先記對象、結果（例如達到 RCE）與是否已有既有筆記可對照；不要轉述攻擊步驟。",
+      "threads": [
+        "ai-security",
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（ARTEX RCE 研究）",
+          "href": "https://news.ycombinator.com/item?id=50702913"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🛃",
+      "headline": "台灣拿到最低 15% 關稅：先記商周這則，不拿來結束「正式公告」那筆待確認",
+      "analysis": "商業週刊（稿件日期 11/26）報導，美國關稅政策再度加碼，台灣目前僅拿到最低 15% 稅率，半導體產業雖暫時躲過加徵，但業界仍不敢鬆懈。這可對照 11/25「美國準備調高關稅、台灣等經濟體被列入加徵名單，當時尚未見正式公告」。本則沒有附上官方文件或公告全文。同日融資維持率降至 120% 再次出現，但網址與 11/26 已記原文相同，沒有新細節。",
+      "view": "我覺得這則最容易被寫成「關稅塵埃落定、半導體安全了」。商周給了 15% 和「暫躲過」兩個具體表述，應該進時間軸；但 11/25 那筆「尚未見正式公告」不能因為雜誌先行報導就自動結案。半導體「暫時」躲過，也本身不是長期豁免的保證。融資維持率則是舊文重登，不要當成今天新的救市措施。",
+      "lesson": "關稅後續先記下報導中的稅率與例外，並核對有沒有官方文件；沒有的話，就和先前的「尚未見正式公告」並放，不要提早結清。",
+      "threads": [
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（台灣 15% 關稅）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55ZmdxMFhvejF0ZVBON3NjN0xmU0t4SHRXanlBSV8tMWU0WjRndHFnYVBSZE5LZ3k1RUt1UFdJZkpMRFl5TUNZZzFYVXVobndpN0ZYYURoUWNfazJJT3JqVzBR?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-26",
+          "id": "i5"
+        },
+        {
+          "date": "2026-11-25",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "icon": "⚡",
+      "headline": "核二、核三被寫成「可能重啟」了，三原則還是沒出現；雲林則傳出名冊與空白票不見",
+      "analysis": "天下雜誌報導，廢除非核家園公投過關後，核二、核三廠重啟成為可能，並探討電價會不會因此下降。這比 11/29、11/30「將依三原則處理核三重啟／能源配比」更往前走了一步，但三原則內容本日仍未展開，電價下降也只是文章探討，不是已定案的費率。同日，雲林縣長驗票傳出 2 本選舉名冊與 3 袋備用空白票下落不明，是 11/29「173 票、對手要求驗票」之後更具體的選務爭議。國民黨敗選後逼宮聲浪升高，李艷秋稱「鄭麗文時代該翻篇」，但鄭麗文已裁示黨務主管留任。另有報導寫民進黨 10 縣市（含收復台中）、國民黨 11 席（含台北市），與既有「守雙北、失台中」並記。",
+      "view": "我覺得選後第三天要把三件事分開。重啟「成為可能」不是已經重啟，更不是電價已經決定調降；三原則連續幾天只被重複，沒有被展開，就還是待確認。雲林名冊與空白票下落不明，是程序公信的新事實，比「要求驗票」更需要被追蹤。黨主席被要求下台、卻裁示留任，也還沒有變成辭職。開票席次若出現更完整的數字，和舊表述並放即可，不必在同一天重寫一次選舉結果總結。",
+      "lesson": "選後政策先分開記「可能發生的重啟」、仍未說明的執行原則，以及選務程序上新出現的爭議；不要用「過關了」把後續寫成已經定案。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "天下雜誌（核二、核三與電價）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RNjRfeWNEaFktMzdDZkR4Q0Q3M04ybTZINEt6eC02VEFEQkUybkhHdVRsT3NJdXdlSTZKRjh4aXFxZmhSX2ZXY0VwekVQUQ?oc=5"
+        },
+        {
+          "title": "Google News（雲林驗票名冊與空白票）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Z2pSMTExbGRmOGFIY2F4ZVZOYm5ndk1CeUtTTElBVTd1bXRPY0NrNGJZLU03el9ndXJFRlJfRTZadnZjbEhtSjNPbkhrZw?oc=5"
+        },
+        {
+          "title": "Google News（國民黨逼宮與留任）",
+          "href": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOFI0Vk1qajl5NXRDODFtTkRxREFTMXlWRkFPQnV1ckFmNkdnMS03d1VYdTd4WWctZkVadzVzZEI1dHVWQ01lSXZpcXJxblQ5X2Rj0gFYQVVfeXFMTmdwU2hSaVNJdVRiY2FQWWVNZklmaE9oSzl6Mm1KYkM3TjZsRlB3NHBLMkNwS045RjVLSG5jRmExOS1PMGl1SGEzMnhpM3g1WEhkRVdkMEV6QQ?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-30",
+          "id": "i6"
+        },
+        {
+          "date": "2026-11-29",
+          "id": "i3"
+        }
+      ]
+    }
+  ]
+}
