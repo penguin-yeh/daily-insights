@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "label": "12/02（三）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-02.html",
+  "verdict": "今天最容易被誤讀的，是「密碼末日」這個標題。Anthropic 一篇格基問題研究的發布被批評為混亂，Cloudflare 隨即說清楚：那套攻擊要的量子電腦現在不存在，運算時間比銀河系壽命還長，現行加密連線仍然安全。真正新的產品消息是 Amazon 交出首個自家開放權重模型 Ergo，以及 Astral 的 Ty 1.0 把型別檢查和 LSP 做進同一條 Rust 工具鏈。帳單上，Claude 提示快取只有 5 分鐘、GPT 有 30 分鐘，對話一停就可能重計費。資本與國安兩線同時變重：波克夏證實巴菲特以 96 歲辭世；黃仁勳經過 7 小時閉門約談後否認黃樂是間諜、否認洩密，川普稱讚證詞誠實——這是聲明，不是拿來結清 11 月那些未證實報導。商周則寫，只有 7.5% 企業能靠 AI 真正獲利。（以上是我的分析觀點。）",
+  "learned": "研究發布的混亂，不等于密碼已被破解；當事人否認，也不等於舊報導已經結案。開放權重、快取時效和「有多少企業真的賺到錢」，要分開記，不要收成同一句 AI 進展。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "後量子密碼仍然安全：先記澄清，不要把發布混亂寫成密碼已被破解",
+      "analysis": "argmin.net 以「Cryptopocalypse」為題，批評 Anthropic 近日發布一項涉及格基問題（lattice problem）的數學研究時溝通混亂，並引用 Fast Company 所稱的 chaotic rollout（HN 446 讚、250 則留言）。同一天 Cloudflare 發文〈後量子密碼學仍然安全〉回應外界疑慮：文中描述的攻擊需要目前根本不存在的量子電腦，且運算時間長於整個銀河系的壽命；結論是使用者的加密資料與網路連線目前仍然安全，不必因單篇研究恐慌。這是公司澄清，不是獨立評測。",
+      "view": "我覺得這則最危險的寫法，就是把部落格標題裡的「末日」直接抄進結論。今天能確定的是發布過程被公開批評，以及 Cloudflare 把攻擊條件寫得很極端來安撫使用者。兩者都該進時間軸，但誰也沒有宣布現有後量子加密已經被攻破。溝通混亂是一回事，密碼學突破是不是可落地的攻擊是另一回事。",
+      "lesson": "遇到「某篇研究讓加密崩潰」的標題，先找攻擊前提（要什麼樣的電腦、要算多久），再決定要不要改自己的結論；發布混亂只說明溝通，不說明密碼已經失效。",
+      "threads": [
+        "ai-verification",
+        "anthropic"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（Cryptopocalypse）",
+          "href": "https://news.ycombinator.com/item?id=50716305"
+        },
+        {
+          "title": "Cloudflare（後量子密碼學仍然安全）",
+          "href": "https://blog.cloudflare.com/pq-is-still-safe/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i2",
+      "icon": "📦",
+      "headline": "Amazon 也交出開放權重模型 Ergo：大廠開源權重又多一則",
+      "analysis": "Amazon 發布首個自家開放權重模型 Ergo，強調推論速度快、成本效益高，並在 Hugging Face 提供權重與完整系列（HN 838 讚、361 則留言）。分區導言把它放在 Meta、Google、Mistral 之後大廠自研開源模型的風潮裡。報導並指出此舉可被視為保護「enterprise exhaust」（企業使用資料）的策略。同一則在本日 HTML 重複出現，另一處熱度快照為 819 讚／355 則留言，數字以首次卡片為準，待確認。",
+      "view": "我覺得這則該留下的是「Amazon 也加入開放權重」這件事，而不是把「enterprise exhaust」寫成已經證實的官方戰略。權重公開、主打速度快與便宜，這是產品事實；為什麼要公開，目前只是報導解讀。它和 Anthropic 那則密碼學風波同一天出現，也不要收成「大廠同一天改寫了安全與開源」。",
+      "lesson": "大廠開放權重的新聞，先記是不是該公司的第一個、權重放在哪、官方怎麼定位成本和速度；策略解讀單獨標示，不要當成已確認的動機。",
+      "threads": [
+        "model-price"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（Amazon Ergo）",
+          "href": "https://news.ycombinator.com/item?id=50718402"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "⏱️",
+      "headline": "Claude 快取 5 分鐘、GPT 30 分鐘：停頓本身會變成帳單",
+      "analysis": "一篇文章比較 Anthropic Claude 與 OpenAI GPT 的提示快取（prompt cache）有效期：Claude 僅 5 分鐘，GPT 長達 30 分鐘。重點是，對話中只要出現較長停頓，Claude 的快取更容易失效，請求可能被重新計費（HN 318 讚、140 則留言）。這是 API 計費時效的比較，不是兩家模型誰比較聰明。",
+      "view": "我覺得這則該接到「怎麼被收費」那條線上，而不是模型評測。5 分鐘和 30 分鐘的差距，會讓同樣一段工作在節奏慢的時候變貴。開發者若只看 token 單價、不看快取能活多久，帳單還是會爆。它和今天 Ty 1.0、Spaces 公開測試不是同一件事，但都提醒：工具的預設值，往往比發表會上的模型名稱更常碰到。",
+      "lesson": "估算 LLM API 成本時，要把提示快取的有效期算進去；會停頓的工作流程，短 TTL 等於比較容易重付一次。",
+      "threads": [
+        "ai-pricing",
+        "anthropic"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（Claude 與 GPT 提示快取時效）",
+          "href": "https://news.ycombinator.com/item?id=50717029"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "⚖️",
+      "headline": "7 小時約談後的否認，不能拿來結清 11 月那些未證實報導",
+      "analysis": "天下與後續報導寫，黃仁勳在美國國會接受長達 7 小時的閉門問訊，聚焦晶片出口與對中技術外洩疑慮。約談後他發表聲明，否認前員工黃樂涉及中國間諜活動，否認洩露機密或協助晶片轉運中國，並強調公司嚴格遵守美國出口管制；本則並提到面對加州檢察長與國會的雙重調查。川普隨後稱讚證詞「非常誠實」。這可接 12/01 聽證前公司推動晶片追蹤與安控高層的報導，以及 11/19 The Information、11/24 紐時關於黃樂的未證實或另行報導。",
+      "view": "我覺得今天要把「聲明說了什麼」和「舊報導是否因此結束」分開。否認、川普口頭稱讚，都是可以進時間軸的事實；11 月那幾則「牽線阿里巴巴」「與國安部官員接觸」仍然是報導，不是已經被判決或被官方撤銷的結論。12/01 的預防性布局，也只說明聽證前公司做了什麼，不是聽證結果。",
+      "lesson": "當事人聲明和第三方未證實報導要並記，不要用其中一個去劃掉另一個；聽證舉行了、聲明發表了，都不等於調查已經結案。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "天下雜誌（7 小時閉門問訊）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yWUFDN01jdmx4S2NtTjduX0FFS2c0aV9qeUR2dS16U0J4aXdqQ1hTcW4yNDRUZ3hKSUdMbWd6UUhPUjBCV2p0N1dzTVMxQQ?oc=5"
+        },
+        {
+          "title": "Google News（黃仁勳聲明與川普稱讚）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SNE1NZ3U4RV9TUTdsc1E0M0dsU2dkeW1xUGMxSUUzR3JmS3NJeWJYbkpYOHpZZW1Ic04wcUVXRU8zemZ5S1M1SkpqaEtpM0VqeGdoRldUbkFLNkw4STRN?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-19",
+          "id": "i4"
+        },
+        {
+          "date": "2026-11-25",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "📉",
+      "headline": "員工都在用 AI，商周卻寫只有 7.5% 的企業真正靠它獲利",
+      "analysis": "商業週刊報導，儘管員工大量使用 AI 工具，實際上僅有 7.5% 的企業能從 AI 投資中真正獲利，多數公司財報上看不到明顯的投資回報率。文章認為若只把 AI 當「省錢工具」會陷入短期陷阱，建議調整策略才能形成長期複利。摘要沒有說明調查機構、樣本數，以及「獲利」如何定義。同日天下引述群聯觀點，稱 AI 普及的瓶頸是記憶體而非 GPU，並對照南亞科、華邦電、旺宏近期股價重挫——那是業者觀點，不是同一則調查。",
+      "view": "我覺得 7.5% 這個數字很適合進時間軸，但不適合被寫成已經核對過的產業普查。它問的是財報上的 ROI，不是員工愛不愛用，這和前幾天「61% 用公司訂閱辦私事」也不要併成同一句「企業 AI 失敗」。沒有方法學以前，先保留「商周這樣報」，以及「省錢陷阱」是文章建議、不是已證實的因果。",
+      "lesson": "看到「只有百分之幾的企業靠 AI 賺到錢」，先問數字出自哪裡、獲利怎麼定義；使用率和財報 ROI 是兩件事。",
+      "threads": [
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（7.5% 企業靠 AI 獲利）",
+          "href": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zMENkcXQwNDdBdFczZG43N2dYczNBdkVzbTFhdnFNM19ENjRhYkMtTDFWNml0ZmNSRWE3cHV4UEN3Sm4zdkNTdEZCQW9oZ3hieE1qbHcwQVlhVzhXZmpGeWJpZy1ZcU9h?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-30",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "icon": "📉",
+      "headline": "波克夏證實巴菲特以 96 歲辭世：先記證實與現金數字，對照留給市場自己做",
+      "analysis": "天下與 Google News 報導華倫·巴菲特辭世，享耆壽 96 歲。後者寫波克夏海瑟威已證實，並留下約 3,774 億美元現金，標誌公司進入「後巴菲特時代」。前一則把其價值投資理念，拿來和當前 AI 狂熱市場的高估值、高槓桿氛圍對照。同日另有美股將於 12/6 啟動 23 小時交易（報導提醒流動性不足、價格失真、系統風險），以及台新銀行與新光銀行將於 2027 年 1 月 1 日合併——導言沒寫年份，以條目正文為準。",
+      "view": "我覺得這則首先是一則已證實的辭世與交接，不是用來對 AI 估值下判決的隐喻。3,774 億美元現金只出現在其中一則，要標來源。價值投資和 AI 熱潮的對照是報導的寫法，我可以並放，但不會把「巴菲特去世」寫成市場已經轉向。23 小時交易和台新新光合併是金融基礎設施的日期，記得對、記得年，比寫成「新常態」有用。",
+      "lesson": "重大人物辭世先記誰證實、留下什麼數字；若報導拿它對照當前市場，把對照標成報導觀點。日期和年份以條目正文為準，不要被導言省略的部分帶過去。",
+      "threads": [
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "天下雜誌（巴菲特辭世）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15RDdfZXVqcjlHNG55TDNMcWVPbHhBRFBjSEVaQjFIbWpIVHh3N3lzODg3bUUyVVFhQXFVQU9nam9UakpySU1hTEZ6SnZ1QQ?oc=5"
+        },
+        {
+          "title": "Google News（波克夏證實與現金）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oWEFPSlhHUExXYTVQT2ttVk52ZXJ4dUhYR2FlbW82N1JaMmlBT29WWVVjX19zUXBxM19jLUMwdV9VZURBcWd5dzBsOEFrak5mTUJzd0dFRks2SEhoeVBN?oc=5"
+        },
+        {
+          "title": "商業週刊+（美股 23 小時交易）",
+          "href": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5RWNXWUhoN3labGpPVkdza3pIeTgwNnFsOG1kSVM1cldjYWZxVGJQM2NBWFloT0RmVE0tVGdVSFlzZjdjU3FCbjNnbGxXNUs0N00wMFl3Tjd5UzVpX2I0aTJ1TnhfZw?oc=5"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
