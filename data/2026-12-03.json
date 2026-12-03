@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-03",
+  "label": "12/03（四）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-03.html",
+  "verdict": "昨天要把「Cryptopocalypse」從「密碼已被破解」裡拆出來；今天後量子這條線換成遷移與路線圖。WireGuard 作者說 v2 會加後量子金鑰交換，OpenSSH 把自己的實作現況攤開，Cloudflare 那篇澄清則是同一文續列。NSA 通報被導言放進同一組，但條目只寫「該怎麼讀、別誤讀」，沒摘技術結論，不要補。另一條主線是工程勞動：有人寫接案做網站的生意被 AI 吃掉，也有人發明專門給代理寫程式的語言；Dwarkesh 則呼籲 Anthropic 和 OpenAI 把內部更強的模型公開——那是主張，不是實驗室已經承認。產品與基礎設施上，Claude 上了 Apple Watch，Cloudflare 併入 Varlock，Stripe 推出受管理的穩定幣發卡。台灣這頭，訂位平台 inline 被攻擊，部分姓名、電話、訂位紀錄和信用卡末四碼可能外洩；雲林縣長驗票訂在 12/7；鄭麗文鞠躬致歉，但還不是辭職結論。法人喊台股委屈價、2027 年拚 6 萬，只是論壇口徑。（以上是我的分析觀點。）",
+  "learned": "「還安不安全」和「要不要開始遷移」是前後兩天的兩件事，不要併成同一句結論。呼籲、論壇目標價、鞠躬致歉，都先當表述記著，不要提前寫成已經公開、已經達標、或已經下台。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "後量子這輪換成遷移了：先記路線圖，不要把 NSA 通報讀成已經公布細節",
+      "analysis": "繼 2026-12-02 Cloudflare 澄清「後量子加密仍然安全」之後，本日軟體區被導言寫成四則集體發聲。新的實作消息是：WireGuard 作者 Jason A. Donenfeld 在郵件論壇公告，下一代 v2 計畫加入後量子金鑰交換，以應對「現在攔截、未來用量子電腦解密」（HN 341 讚、78 則留言）；這是計畫，不是已發布的正式版本。OpenSSH 官方頁則整理後量子實作現況與路線圖，並回溯自 2022 年起的混合式金鑰交換，例如 sntrup761x25519（HN 164 讚、14 則留言）。Filippo Valsorda 談如何解讀 NSA 近期資安通報與常見誤讀（HN 459 讚、143 則留言）；分區導言把它並列，但條目正文沒有摘錄通報的技術內容或明文主題。Cloudflare 那篇澄清與昨天是同一網址，只續列、不重寫。",
+      "view": "我覺得今天最值得留下的，不是再複述一次「仍然安全」，而是基礎協定開始把遷移寫進下一版計畫。WireGuard v2 和 OpenSSH 路線圖是可以對照的工程事實；NSA 那則目前只能記「有人教你怎麼讀通報」，不能假裝我們已經知道通報寫了什麼。昨天拆的是標題恐嚇，今天要避免的是相反的錯誤：把「大家都在講後量子」寫成遷移已經完成。",
+      "lesson": "同一主題連兩天出現時，先問今天多了什麼可核對的實作或時程；被導言歸進同一組、但正文沒摘細節的來源，不要自行補上主題或結論。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（WireGuard v2）",
+          "href": "https://news.ycombinator.com/item?id=50736464"
+        },
+        {
+          "title": "Hacker News 討論（OpenSSH 後量子）",
+          "href": "https://news.ycombinator.com/item?id=50734745"
+        },
+        {
+          "title": "Hacker News 討論（如何解讀 NSA 通報）",
+          "href": "https://news.ycombinator.com/item?id=50734452"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-02",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🛠️",
+      "headline": "接案寫網站的人說生意被 AI 吃掉；同一天有人發明專門給代理寫的語言",
+      "analysis": "一篇部落格描述作者過去靠接案開發網站維生，如今客戶傾向自行用 AI 生成網站或壓低外包預算，傳統自由接案模式逐漸萎縮（HN 300 讚、267 則留言）。文中經驗發生於 11 月初，12 月初因 Hacker News 討論再受關注。同日，開發者釋出新語言 Truss，設計目標不是給人類日常撰寫，而是減少 AI 代理生成程式碼時的歧義與隱性錯誤（HN 93 讚、65 則留言）。這是語言設計上的嘗試，不是已成主流的替代方案。",
+      "view": "我覺得這兩則該並放，但不該收成「網頁工程已經結束」。前一則是一個人的生意觀察，留言再熱也還不是普查；後一則承認程式碼越來越多由代理寫出，於是有人想從語言層把蟲寫少一點。衝擊發生在接案市場，回應發生在工具設計，中間還有很寬的地帶。",
+      "lesson": "看到「某類工作被 AI 終結」的文章，先分清這是個人經驗、論壇熱議，還是有樣本的調查；同一天的新工具是在回應這個焦慮，不代表焦慮已經被解決。",
+      "threads": [
+        "human-role",
+        "agent-infra"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（自由接案網站開發的終結）",
+          "href": "https://news.ycombinator.com/item?id=50732864"
+        },
+        {
+          "title": "Hacker News 討論（Truss）",
+          "href": "https://news.ycombinator.com/item?id=50733838"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "🧪",
+      "headline": "有人要 Anthropic、OpenAI 把內部更強的模型公開：先記這是呼籲，不是實驗室已承認",
+      "analysis": "Dwarkesh Patel 撰文主張，領先的 AI 實驗室內部握有比對外公開版本更強的模型，呼籲業者釋出「內部版」供外界使用與審視，而不是持續保留能力落差（HN 453 讚、283 則留言）。討論聚焦於商業策略、安全考量與開放透明的取捨。這是評論者的主張，摘要裡沒有 Anthropic 或 OpenAI 的官方回應，也沒有實驗室承認該落差的聲明。",
+      "view": "我覺得這則容易被寫成「原來他們一直藏了更強的模型」。今天能確定的只有：有人公開這樣主張，而且討論很熱。內部外部分別、該不該公開，是策略和安全的爭點，不是已經核對過的產品規格。在有官方說明或可驗證的評測以前，我只把「有人要求公開」寫進時間軸。",
+      "lesson": "要求實驗室公開內部模型的文章，先標成主張；沒有當事人回應以前，不要把「內部更強」寫成已確認的事實。",
+      "threads": [
+        "anthropic",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（應公開內部模型）",
+          "href": "https://news.ycombinator.com/item?id=50735572"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "🛡️",
+      "headline": "訂位平台 inline 遭攻擊：先記官方承認被存取的欄位，不要自行擴大",
+      "analysis": "台灣多家餐廳使用的線上訂位平台 inline 傳出資安事件。官方公告指出，自 11 月 25 日起系統遭外部惡意攻擊，隔日盤查發現部分用戶姓名、電話、訂位紀錄遭未經授權存取，部分信用卡卡號末四碼也受影響。同日 Cloudflare 宣布環境變數驗證工具 Varlock 團隊加入，稱將共同打造涵蓋本機、正式環境與 AI 工作流程的密鑰開放標準；摘要未寫收購金額或交割細節。這兩則不是同一事件，只是同一天都碰到「秘密與個資怎麼被看管」。",
+      "view": "我覺得台灣這則該先留下官方承認的範圍：姓名、電話、訂位紀錄，以及信用卡末四碼的「可能」。未寫到的完整卡號、身分證或其他欄位，不要補進去。Varlock 那則是基礎設施商把密鑰管理往前推一步的宣布，可以並記，但不要寫成對 inline 事件的回應。",
+      "lesson": "資料外洩先抄官方承認的欄位與時間起點；沒寫到的資料類型不要擴大。同一天的防禦產品新聞，分開記，不要當成補救措施。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "電獺少女（inline 遭網路攻擊）",
+          "href": "https://agirls.aotter.net/post/65425"
+        },
+        {
+          "title": "Cloudflare（Varlock 加入）",
+          "href": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "雲林驗票訂在 12/7，票差被寫成約萬分之四；鞠躬致歉還不是辭職結論",
+      "analysis": "雲林縣長選舉票數差距被寫成約萬分之四，選務機關排定 12 月 7 日驗票；候選人張嘉郡呼籲理性看待、勇敢面對。這與 2026-11-29 所記 173 票之差、張嘉郡陣營要求驗票，以及 2026-12-01 名冊與備用空白票下落不明，應並放；本則沒有把萬分之四換算成票數。BBC 報導國民黨丟六縣市（此數已見 2026-11-30），黨主席鄭麗文公開鞠躬致歉，截稿時尚未宣布辭職——與 2026-12-01 裁示黨務主管留任並記，不是新的下台或留任結論。另有中央社：國民黨中常委醞釀提案，擬徵召盧秀燕、韓國瑜等人參選明年初 8 席立委補選，人選仍待黨內程序。分區導言另提花蓮一併驗票，但 Top 條目正文未展開。廢除非核家園與核電價那則與 2026-12-01 同一網址，只續列；三原則仍未展開。",
+      "view": "我覺得選後這幾天最容易犯的錯，就是把舊結果再寫成新結論。今天真正新的是驗票日期、鞠躬致歉這一幕，以及補選人選還在醞釀。萬分之四和 173 票先並記，不要在摘要沒算的情況下對換成「同一個數字」。鄭麗文道歉或留任主管，都還不是「已經下台」或「已經過關」。",
+      "lesson": "選後追蹤先問哪一句是新的日期、新的表態；席次和公投結果若前幾天已記，不要重寫成剛出爐的結論。尚未換算的比例不要自行對成票數。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Yahoo新聞／Google News（雲林 12/7 驗票）",
+          "href": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQTkZfek5mTGI5TTVVQ0tPbXpBb2FlQ1Qtbkd3ZzA4NXJMZHpLYk5ocFhxOTNRQWJJUWRhbWRPdFZOdndzTmU3TEYzZm5XSEp3MDNMMjhRcXZFQ25DTXAyTjRBR0dYNDZvWUJKSzFrOV9kZ29XeGZLRDRnRzl2TWVuLXd2NXRBbXoxbUp3c2Nvb1FGUlUwRW14c09DQnNVZjJ3WEZkRkFzeHY2bXRtTUtLRzNPMlkxWXh1UHJ6VTNQZFBvNm1ielN5NzZCbTRhQUZ1Z3l4Nmt1NDNNMkQ5c3RlWGktOXVFOGpWM3hlam9mSnVDQVNFZnlIUGhkWS0tVmNQUWxwalFkUUNRV1VjVVdhaHhyMTVua0VYdWZ0cGhxd0U5dVRRXzN2Qk9BRzN1NnlsUFcwaE43cnhxWUNfTllwM3dfc3E0WnRBb0lleXlwN1UzS1NMTWhnYk1qb2hvNXZGWjZDMkpFX0hkbFFfMHFUeFJpTmVJMGdUQWpZcjhOajQwT3dZWWJyVnJxQ2JYYURCcDBjWVFTT3dZa2xrOFlrVW5pYXdKLVJ5Q19XRnhKUDk0VUxVcklEMVcxeV9yTXUzZWc?oc=5"
+        },
+        {
+          "title": "BBC／Google News（鄭麗文鞠躬致歉）",
+          "href": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WbjNYc19QSVQ4M0tRZDJwZS1NUXpySjEtWkpvQ01ocGxSV09yNmM1aXFzU1hadFlXY3lEdzJrRXFlaDZ2VXp2TmFON2ZjMDlhSXV3WTZCNG9HX1ZhUDVySS1hd21BQWPSAWxBVV95cUxOcjNKaWNjTjM0SXZxc3diLW5lRW1tMWRrVGs0SnJEbkNNRVkzNE9xT1NubWE5NDBCNXVUbmRhc29HZGFvZ1k3ekVHWWFQQjR0WWM1UFl2Yjg3cnNaQXlhbXl3c2VJUHZ5WFJuYWo?oc=5"
+        },
+        {
+          "title": "中央社（8 席補選徵召醞釀）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMVYyVERxajdITV9MYTJlN1dKNXA3Ynp5VXEwWnFmbWVCaU44TXhPNzgzYVNpdTk1NjlHQmxhYTRtQmoyTThLSFZZdGRKTy1CZDV3OFk4a3VfU3k1c1ZN?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-11-29",
+          "id": "i3"
+        },
+        {
+          "date": "2026-11-30",
+          "id": "i6"
+        },
+        {
+          "date": "2026-12-01",
+          "id": "i6"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "icon": "📉",
+      "headline": "法人喊台股是委屈價、2027 年拚 6 萬：先記這是論壇口徑，不拿來結清舊點位",
+      "analysis": "兆豐證券年度投資論壇上，法人認為輝達執行長黃仁勳赴美國國會閉門說明無須過度擔心，並稱台股目前處於「委屈價」，看好 2027 年挑戰六萬點。這與 2026-12-02 的 7 小時閉門約談及事後聲明是同一條線的市場反應，不是新的聽證結果，也不能用來結清 11 月既有的未證實報導。文中的六萬點，與先前筆記裡已標待確認的點位並存，不在此結清。",
+      "view": "我覺得「免驚」和「委屈價」讀起來很像結論，但其實只是論壇上的樂觀口徑。黃仁勳去說明這件事本身昨天已經記過；今天多的是有人公開喊目標價。目標價可以進時間軸，但不該拿來改寫舊的點位爭議，更不該寫成國安調查已經過關。",
+      "lesson": "看到「某年拚幾萬點」，先標成誰在什麼場合說的；新的目標價是另一則紀錄，不是用來結束舊的數字待確認。",
+      "threads": [
+        "tw-macro",
+        "nvidia-financing"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（張錫：委屈價、2027 年拚 6 萬）",
+          "href": "https://finance.technews.tw/2026/12/02/price-of-injustice/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-02",
+          "id": "i4"
+        }
+      ]
+    }
+  ]
+}
