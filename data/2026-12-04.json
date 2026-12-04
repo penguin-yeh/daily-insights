@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-04",
+  "label": "12/04（五）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-04.html",
+  "verdict": "後量子這條線又往前一步：不是再討論「有沒有被破解」，而是大廠把時程和產品版本往前推。Cloudflare 說，因為「AI 加速的研究」，全面後量子加密的內部期限從 2029 提前到 2027；同一天 Tailscale 的 v1.106 加入後量子金鑰交換。這和 12/03 WireGuard v2 還只是計畫、OpenSSH 攤開路線圖，是同一條線的不同階段。延伸閱讀裡 Stripe 也寫了支付基礎設施要導入後量子加密，但本日只有一行，不能當成已經知道範圍和時程。工程流程的另一面是人還在不在迴路裡：有人觀察 Amazon 六頁文件開始被 AI 代寫代讀，有人教你怎麼審 9000 行的 PR，ArkType 3.0 則為了 agentic coding 改走預編譯。台灣這頭，龍科三期核定的是 2028 年底前的用地，南亞科營收年增 365% 並動土封測廠；GDP 上看 13.28% 是展望，報導自己也說多數人未必有感。黃仁勳聽證的「7 大交鋒」是整理稿，議員的罵詞不能當結案。雲林的票和名冊還在找，卓榮泰要中選會說清楚；花蓮的驗票今天才進入 Top 條目。（以上是我的分析觀點。）",
+  "learned": "期限提前、版本號寫上後量子，都還不是「量子電腦已經能解」。觀察、據報和展望，先標來源和語氣，不要提前寫成官方已宣布或全年已經定案。選務問題若前幾天已出現，今天要問的是有沒有新的日期、新的層級在過問。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "後量子從路線圖變成期限與版本號：先記誰提前、誰已經寫進發版",
+      "analysis": "Cloudflare 宣布 Project Quantum Leap：把「全面後量子加密」的內部期限由原訂 2029 年提前至 2027 年，理由是「AI 加速的研究」讓威脅更緊迫。同一天，Tailscale v1.106 加入後量子金鑰交換（HN 249 讚、41 則留言）；摘要沒有寫用哪套演算法。這兩則要和 12/02 Cloudflare「仍然安全」的澄清、12/03 WireGuard v2 計畫與 OpenSSH 路線圖放在同一條線上：昨天多的是計畫和說明，今天多的是一個提前兩年的內部時程，以及一個已編號版本的功能。延伸閱讀另有 Stripe 12/3 部落格，本日 HTML 只有一行「說明如何在支付基礎設施導入後量子加密」，不能補上範圍或完成日。",
+      "view": "我覺得今天最容易寫錯的，是把「期限提前」讀成「昨天說還安全、今天又改口」。Cloudflare 12/02 講的是那套格基攻擊目前做不到；12/04 講的是公司自己要把遷移做完的日子往前拉。兩者可以並存。Tailscale 比 WireGuard v2 的公告更具體，因為它已經掛上版本號，但我們仍然不知道實作細節。Stripe 那行只適合在時間軸旁邊註記「有這篇」，不適合寫成支付業已經完成遷移。",
+      "lesson": "看到後量子新聞，先分清這是澄清、路線圖、內部期限，還是某個版本真正加入了金鑰交換；期限為何提前，若只是公司自己的理由，就標成公司表述。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare（Project Quantum Leap，2027）",
+          "href": "https://blog.cloudflare.com/project-quantum-leap/"
+        },
+        {
+          "title": "Hacker News 討論（Tailscale v1.106）",
+          "href": "https://news.ycombinator.com/item?id=50750276"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-02",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-03",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🛠️",
+      "headline": "六頁文件被 AI 代寫代讀、PR 長到 9000 行：先問人還在不在迴路裡",
+      "analysis": "The Pragmatic Engineer 刊出前 Amazon 工程師的觀察：該公司著名的六頁文件，正越來越多由 AI 代寫，也越來越多由 AI 閱讀與摘要；作者認為這不是正向訊號，因為這套文化原本靠人寫、人讀來逼出深思。同日 Doximity 技術部落格分享如何面對動輒上萬行（標題寫 9000 行）的巨型 PR，並維持工程師的判斷角色（HN 僅 10 讚、4 則留言）。ArkType 3.0 則從工具面回應：作者說 agentic 開發改變了動態引入與多一道建置步驟的取捨，因此推出預編譯的 TypeScript 驗證器（HN 33 讚、7 則留言）。摘要沒有完整功能清單。",
+      "view": "我覺得這三則該並放，但不該收成「寫作文化已經崩潰」或「工程審查已經失效」。六頁文件那則是前員工的觀察，不是 Amazon 官方承認；9000 行 PR 是一個人的方法分享，熱度也不高。真正共同的問題是：當草稿和初審都可以自動化，人還有沒有一個非做不可的步驟。ArkType 選擇用預編譯去遷就代理寫程式，是工具在改，不是證明人已經退出。",
+      "lesson": "談到 AI 改變工程流程，先分清這是前員工觀察、個人方法，還是產品發布；不要把「可能被架空」寫成「已經崩潰」。",
+      "threads": [
+        "human-role",
+        "agent-infra",
+        "review-merge"
+      ],
+      "sources": [
+        {
+          "title": "The Pragmatic Engineer（Amazon 六頁文件）",
+          "href": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"
+        },
+        {
+          "title": "Hacker News 討論（9000 行 PR）",
+          "href": "https://news.ycombinator.com/item?id=50752914"
+        },
+        {
+          "title": "Hacker News 討論（ArkType 3.0）",
+          "href": "https://news.ycombinator.com/item?id=50749041"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-03",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "🛡️",
+      "headline": "Snap Store 的山寨上傳者換了 8 個名字又回來了",
+      "analysis": "OMG! Ubuntu! 追蹤報導：上個月曾有超過 400 個來自 4 個帳號的農場式應用灌入 Snap Store，經揭露後下架；如今類似應用又以 8 個聽起來更通用的新發行者名稱重新出現，目前已超過 100 個新上架，UI 與介紹文字同樣模板化，並附上指向同一個帳號的捐款連結。這是平台治理與供應鏈信任的後續，摘要沒有寫 Snap Store 是否已再次下架。",
+      "view": "我覺得這則該留下的是手法在進化：換名稱、換帳號，捐款連結還指回同一處。上次下架並沒有把問題結束。還沒看到平台的新處理結果以前，我不會寫成「又清完了」，也不會把數量從「超過 100」再往上補。",
+      "lesson": "商店裡的假上架被拿下之後，要繼續看它會不會換身份回流；沒寫是否再次下架，就不要提前寫成已經處理完畢。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "OMG! Ubuntu!（Snap Store 山寨上傳者回流）",
+          "href": "https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "⚖️",
+      "headline": "天下整理聽證「7 大交鋒」：議員的罵詞要進時間軸，但不能當結案",
+      "analysis": "天下雜誌以「被罵騙子、被指出賣國家」為題，整理黃仁勳在美國國會聽證會上的「7 大交鋒」，並寫同場另一篇晨間新聞提及川普表態支持對相關爭議徹查。焦點仍是晶片出口與對中市場布局。這應與 12/02 的 7 小時閉門約談及事後否認、12/03 法人在論壇上說「免驚」、看好台股，放在同一條線；本則並沒有證明這是另一場新的聽證會，也不該用來結清 11 月那些未證實報導。",
+      "view": "我覺得標題裡的「騙子」「出賣國家」很刺眼，但那是報導轉述的議員用語，不是已經成立的指控。今天多的是一份整理稿，以及「徹查」被再提一次。昨天法人喊免驚，今天議員的措辭很重，兩者都是口徑，誰也不能拿來結束這條線。",
+      "lesson": "政治人物的罵詞和「支持徹查」都先當表述記下；同一事件的後續整理稿，不要自動加成第二次聽證會，也不要拿來結清舊的未證實報導。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "天下雜誌（黃仁勳國會聽證 7 大交鋒）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSzVVMjlOS1ZHSHBwZmlpSWM0ZXlPWW9DVS1SajV4dmpZbi1nSGVHUDVSRGlCRktQR1g5TC16a1JTbktqT2JxYk1pTF9wQQ?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-02",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-03",
+          "id": "i6"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "雲林的票和名冊還在找，卓榮泰要中選會說清楚；花蓮驗票終於進了條目",
+      "analysis": "九合一後，雲林縣長選舉驗票過程中，多袋用餘票與部分選舉人名冊仍查無蹤跡；行政院長卓榮泰公開要求中選會釐清是否涉及行政疏失。花蓮縣也將於週五展開驗票。這和 12/01 所記 2 本名冊、3 袋備用空白票下落不明，以及 12/03 雲林驗票訂於 12/7、票差約萬分之四，應並放，而不是取代。12/03 的分區導言已經提到花蓮一併驗票，但當時 Top 條目沒有展開；本則才把花蓮寫進來。稿件日期是 12/3，「週五」依日曆是 2026-12-04，是否即指當週五，待確認。",
+      "view": "我覺得選務這條線今天真正新的，是行政院長出面要中選會說明，以及花蓮驗票從導言走進條目。雲林的東西還沒找到，12/7 的驗票日期也不用改寫。日期若只寫「週五」，先標稿件日，不要假裝摘要已經印了 12/4。",
+      "lesson": "選務爭議若連續出現，先問哪一句是新的層級、新的場次；舊的遺失與既定驗票日要並記，不要用新標題覆蓋。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（雲林仍在找票、花蓮週五驗票）",
+          "href": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeTJxdm5LaHV0TXVZNGhoT0pFU3lZTlgzYVRELUlkTm40bG9YaFhRSVBySFEtNUlNZGREVnVKRUNKRjM2aV95RWlWN0ZjNnpJM3JyY0lCV2xIU1F3SWtKOFN5aXFBR3UyOTlSU29ieUdUSW16Vi1jZWZCWE5wWnU3VThMWWFibTdULUtBTWZvTm1SNTBOUGx3UTk0OHVJR1lyLWc5TXFSN0xOSlcwY0xfc2lxbkV3eEU0UXg0RVpUVXU2RC1NYzhWbmpLc3ZsQ3JjbTZZdURYWm1HRG9IaUF3bzNxb2paaTZ3SWNmSzZneHhkS3FXZDIyRWRCbXBDOFpPdS0zMDJtSUg?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-01",
+          "id": "i6"
+        },
+        {
+          "date": "2026-12-03",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "icon": "📉",
+      "headline": "GDP 上看 13.28% 是展望，日圓跌破 161 是匯率：有感與否不要和決算混在一起",
+      "analysis": "TechNews 寫台灣今年經濟成長率上看 13.28%，有望創近 48 年新高，主要由 AI 相關出口與投資帶動；同時指出多數人很難從薪水或日常生活感受到這波成長。摘要沒有寫預測機構，也沒有說這已是正式決算。天下則報導日圓兌美元貶破 161，並分析可能牽動亞洲資金與台灣出口廠商的匯兌成本。同日還有行政院核定龍科三期、目標 2028 年底前取得用地，以及南亞科 11 月營收年增 365%、屏東 3D 封測廠動土——那是用地與廠商數字，和 GDP 展望不是同一層。",
+      "view": "我覺得 13.28% 這個數字很適合進時間軸，但不適合當已實現的「AI 讓台灣大豐收」。報導自己已經把「上看」「有望」和「未必有感」寫在同一篇裡。日圓 161 是盤勢事實，後面會不會再貶、對台廠成本影響多大，仍是分析。用地核定和一家記憶體廠的營收，可以說明投資在發生，但不能拿來替 13.28% 做交叉驗證。",
+      "lesson": "宏觀成長率若寫的是「上看」「有望」，先當展望，並問是誰估的；匯率突破和民眾是否有感，要分開記。",
+      "threads": [
+        "tw-macro",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（GDP 上看 13.28%）",
+          "href": "https://finance.technews.tw/2026/12/04/taiwan-gdp-growth-13-28-percent-ai-dividend-not-everyone/"
+        },
+        {
+          "title": "天下雜誌（日圓貶破 161）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZR1l4SDNoM096QkY4YmF1bUlzSWZWT1M4U1h0Q2xzZmt3dlZVWFV0ZkRibE9mQWFLbWJEZUhyS2FVR1hwdk1aREx2Q3YyQQ?oc=5"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
