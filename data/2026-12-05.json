@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-05",
+  "label": "12/05（六）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-05.html",
+  "verdict": "後量子這條線今天最有用的，不是再複述 Cloudflare 把期限提前到 2027——那和昨天是同一篇，只續列。真正新的是 Stripe 把範圍和日期寫清楚了：目標 2026 年 12 月 31 日前，讓支援的用戶端能在客戶儀表板與 API 使用後量子金鑰交換。昨天延伸閱讀只有一行，今天才進 Top。HN 上另有人寫怎麼替 GitHub SSH 開後量子金鑰交換，那是指南，不是 GitHub 官方已預設開啟。導言提到的「ECC P-256 被破解」只是謠言討論，沒有進 Top，不能當成密碼已被攻破。工程文化上，Amazon 六頁文件那則也是昨天的同文；今天新的是有人把寫程式畫成「手寫」到「vibe coding」的光譜。Meta 則把 RAG 檢索搬進廣告推薦，要拉長的是使用者歷史，不是聊天機器人的記憶。黃仁勳這條線變重：商周寫參議院聽證裡，走私相關說法從「沒有證據」轉成承認「確實有走私」——這是報導整理，還要待確認證詞原文，也不能拿來結束 11 月那些未證實報導，或取消 12/02 的否認。天下同時在問為什麼遲交財報。花蓮驗票首日就出現票數和票袋對不上，張峻得票增加，但「會不會翻盤」還不是已經翻了。檔期方面，《激戰》DLC「來世」訂在 2027-01-14，Netflix／WIT 重製的《航海王》定檔 2027-02-04，年份以條目正文為準。（以上是我的分析觀點。）",
+  "learned": "同一篇公司部落格，昨天只有一行、今天才寫出日期和範圍，要以後者為準，但不要補它沒寫的部分。說法轉變、遲交、作秀，都先標成報導或評論；選務瑕疵先記具體數字，不要提前寫成結果已經翻盤。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "Stripe 設了 12 月 31 日這條線：儀表板和 API 要能做後量子金鑰交換",
+      "analysis": "Stripe 宣布將加速後量子金鑰交換佈署，目標是在 2026 年 12 月 31 日前，讓支援的用戶端能在客戶儀表板與 API 上使用後量子金鑰交換。同一篇 12/3 部落格在 12/04 的每日報只出現在延伸閱讀，當時只有一行「說明如何在支付基礎設施導入後量子加密」，沒有日期和範圍。Cloudflare 把全面後量子期限從 2029 提前到 2027，與昨天是同一網址，本日只續列。另有一篇開發者指南，說明如何為連接 GitHub 的 SSH 啟用後量子金鑰交換（HN 23 讚、9 則留言）；這不是 GitHub 官方宣布預設開啟。軟體區導言提到 HN 上有「ECC P-256 被破解」的謠言討論，但該討論未進入本日 Top 條目。",
+      "view": "我覺得今天該留下的是一條可以核對的日期，以及「儀表板與 API、支援的用戶端」這個範圍，而不是再把 Cloudflare 的 2027 重寫一遍。還沒寫成所有連線都已遷完。GitHub 那則很容易被抄成「GitHub 已經全面後量子」，其實只是一篇教你怎麼開的指南。P-256 被破解如果只出現在導言、又被標成謠言，就不該進結論。",
+      "lesson": "同一來源先後兩天出現時，要問今天多了什麼可核對的日期或範圍；操作指南不要寫成平台官方已預設開啟。導言裡的謠言，沒進條目就不要當成事實。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Stripe Blog（後量子金鑰交換，目標 12/31）",
+          "href": "https://stripe.com/blog/pqc"
+        },
+        {
+          "title": "Hacker News 討論（Post-Quantum GitHub SSH）",
+          "href": "https://news.ycombinator.com/item?id=50767154"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-04",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-03",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🛠️",
+      "headline": "今天新的不是六頁文件，是有人把寫程式畫成「手寫」到 vibe coding 的光譜",
+      "analysis": "Hacker News 討論「The spectrum between coding and vibe coding」：開發者在完全手寫與完全交給 AI 隨興生成之間，其實有一段連續的協作光譜（HN 132 讚、83 則留言）。這和 12/04 The Pragmatic Engineer 觀察 Amazon 六頁文件被 AI 代寫代讀，是同一條「人還在不在迴路裡」的討論；六頁文件那則與昨天同一網址，本日只續列。同日 Meta 工程部落格介紹 Long Memory Search Modeling，把 RAG 檢索用於廣告推薦，把較長期的使用者互動歷史當成可索引資料——這是推薦系統技術，不是聊天助手的長期記憶，摘要也沒有給效果數字。Show HN 上的 Weavon 則宣稱以 9.3 MB 的 Rust 二進位檔，在 Pandoc 3.13 的 65,937 項測試中達到 99.93% 一致，速度快 15.3–49.7 倍，並內建 PDF 引擎；那是作者的基準測試宣稱。",
+      "view": "我覺得六頁文件不用再寫成新消息。今天比較有用的是這條光譜：問題不再是「用不用 AI」，而是人還握著哪一段。Meta 那則很容易被寫成「AI 更懂你了」；它談的是廣告推薦能看更長的歷史，不是某個對話產品上了記憶。Weavon 的數字可以進時間軸，但要標成宣稱。",
+      "lesson": "連續兩天的文化觀察，先問哪一則是新文、哪一則只是重掛。推薦系統的「長期記憶」和聊天助手的記憶不是同一件事；基準測試數字要標來源。",
+      "threads": [
+        "human-role",
+        "agent-infra"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News 討論（coding 與 vibe coding 的光譜）",
+          "href": "https://news.ycombinator.com/item?id=50763084"
+        },
+        {
+          "title": "Engineering at Meta（Long Memory Search Modeling）",
+          "href": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+        },
+        {
+          "title": "Hacker News 討論（Weavon）",
+          "href": "https://news.ycombinator.com/item?id=50762625"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-04",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "⚖️",
+      "headline": "商周寫聽證裡的走私說法變了：先記這則報導，不要當成結案或改寫舊否認",
+      "analysis": "商周描述黃仁勳在參議院聽證中，原先否認輝達晶片有走私，後來在質詢下轉為承認「確實有走私」，並稱為最難熬的三小時。這是報導對攻防的整理，摘要沒有附證詞原文。同日 TechNews 寫他週四出席聯邦參議院公開聽證會，遭兩黨質詢個人行為與出口管制；馬斯克隨後在社群嘲諷整場「根本是作秀」。天下則追問輝達為何遲交財報、亮眼業績是否仍可信，但沒有寫原訂公布日、遲了多久，或公司怎麼說明。這些應與 12/02 的 7 小時閉門約談及事後否認、12/04 的「7 大交鋒」整理並放；公開場和閉門場不要自動當成同一場，11 月未證實報導也不在此結清。",
+      "view": "我覺得「確實有走私」這幾個字很重，但今天能確定的只是：有一份商周稿這樣寫聽證攻防。它不能直接覆蓋 12/02 的否認，也不能當成法院或主管機關的認定。遲交財報是另一則質疑，缺日期就不要補。馬斯克的「作秀」只是他的評論。",
+      "lesson": "證詞被寫成「改口」時，先標這是哪家媒體的整理、有沒有原文可對；同一週的閉門與公開場先並記，不要收成一場。質疑遲交，先問原訂日和公司說明在不在摘要裡。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（聽證：走私說法轉變）",
+          "href": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pWmhWejZpZm0tN21tY1lyWTI4NDF6aUMzR2NtRHdUcDdBa1BGRndncnVCbVVuQUpRZjJkRmV2NlJ2YTZVcGNYOUtncnhOYmY1ejhlaTI5SC1TRkhBQ0RybC1DLUhOLTRfWFVkNQ?oc=5"
+        },
+        {
+          "title": "天下雜誌（輝達為何遲交財報）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TeUZ6TDNLOWZWZmdlS1hXVFV6VkdxZnFuTVN4WG1IWnhyWlkzZWx0RnlISTV1aWdMeUJoUUZsdTEzeGFXYVcyNWpKbG04UQ?oc=5"
+        },
+        {
+          "title": "TechNews（馬斯克稱聽證是作秀）",
+          "href": "https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-02",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-04",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "icon": "🗳️",
+      "headline": "花蓮驗票第一天：多 1 張票、票袋少了 4 包，得票有變，但還不是翻盤",
+      "analysis": "花蓮縣長選舉驗票第一天，新城鄉兩處投開票所被發現投票數比領票數多 1 張，彌封票袋出現 11 包變 7 包，張峻得票數因此增加；報導寫游淑貞能否保住縣長寶座「面臨變數」。全縣近 17 萬張選票須於 20 日內依法驗完。這補上 12/04 導言已提到、但當時 Top 條目沒有展開的花蓮驗票，也和雲林 12/7 驗票、名冊與用餘票下落不明的紀錄分開記。綜合區導言另提雲林名冊後來在斗六公所尋回，以及藍營補選布局，但都沒有進入本日 Top 條目正文。",
+      "view": "我覺得今天該留下的是三個可核對的情節：多 1 張、11 包變 7 包、張峻得票增加。標題裡的「會翻盤嗎」是提問，不是結果。20 日內驗完是法定時程，不是已經驗完。導言裡雲林名冊尋回這句，沒有條目支撐，我只在來源註記裡留下，不拿來結束 12/01、12/04 那條遺失紀錄。",
+      "lesson": "驗票新聞先抄具體的票數差、袋數差和誰的票增加；「面臨變數」不要寫成已經翻盤。導言有、條目沒有的消息，不要逕自寫進時間軸。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（花蓮驗票首日）",
+          "href": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMU1OTFluSVdlaU9pSzBLQ2t3WW1fckpWSEx6MUdVYWxoTEY4aEtUejVZbzkyZmd5UmJuZ014TldhTzhSVDJ6ZmZTeU1WbVFy?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-03",
+          "id": "i5"
+        },
+        {
+          "date": "2026-12-04",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "📉",
+      "headline": "記憶體現貨三週跌逾兩成：先和昨天的營收創新高分開記，不要收成互相取消",
+      "analysis": "TechNews 報導，歷經一年狂飆後，記憶體現貨價格在三週內重挫逾兩成，市場出現年底拋售，原廠與模組廠的獲利走勢開始分家，並問這波由 AI 需求帶動的循環是否正從供給緊缺轉向調整。這和 12/04 南亞科公布 11 月營收年增 365%、並動土屏東 3D 封測廠，是不同指標：一個是現貨價、一個是單月營收與資本支出，應並放，而不是用今天這則去取消昨天那則。同日另有台積電亞利桑那第五座廠在 12/4 動土，以及商周稱其技術跨入二奈米以下「埃米世代」——後者沒有列出製程代號或量產時程。",
+      "view": "我覺得「跌逾兩成」很適合進時間軸，但不適合寫成記憶體行情已經結束，更不適合拿來改寫南亞科昨天的營收數字。兩則問的不是同一個月、同一種價格。亞利桑那動土是產能布局的事實；「埃米世代」先當商周用詞，細節不夠就不要補。",
+      "lesson": "現貨價、單月營收和擴產動土是三層數字，跌了其中一個，不要自動改寫另外兩個。製程世代的標題若沒有代號和時程，就只記「報導這樣稱呼」。",
+      "threads": [
+        "semi-capacity",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（記憶體現貨三週跌逾兩成）",
+          "href": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/"
+        },
+        {
+          "title": "TechNews（台積電亞利桑那第五座廠動土）",
+          "href": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
