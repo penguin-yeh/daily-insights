@@ -67,31 +67,12 @@ h2.sh{margin:34px 0 14px;font:600 .75rem var(--mono);letter-spacing:.14em;color:
 footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font:.78rem var(--mono)}
 :focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media (max-width:600px){header h1{font-size:1.6rem}.hero p{font-size:1rem}.card{padding:16px 14px 10px}}
-/* ---- 手機閱讀模式（≤768px）：卡片預設只顯示主線標籤＋標題，點開才看內文；桌面與無 JS 完全不變 ---- */
-.mbtn,.sbtn,.cbtn{display:none}
+/* ---- 手機閱讀模式（≤768px）：只收合「今日判讀」長段；卡片與持續追蹤完整顯示；桌面與無 JS 完全不變 ---- */
+.hbtn{display:none}
 @media (max-width:768px){
-.nav .mbtn{display:inline-block}
-.nav{gap:6px;padding:8px 6px}
-.nav button,.nav select{padding:6px 8px;font-size:.8rem}
-.card.cmp .tags{align-items:center}
-.card.cmp .cbtn{display:inline-flex}
-.cbtn,.sbtn{align-items:center;justify-content:center;gap:4px;min-width:68px;min-height:40px;padding:0 10px;font:600 .78rem var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:pointer}
-.card.cmp .cbtn{margin-left:auto}
-.card.cmp:not(.open)>:not(.tags):not(h3){display:none}
-.card.cmp h3{cursor:pointer;margin-bottom:0}
-.card.cmp.open h3{margin-bottom:12px}
-.card.cmp{margin-bottom:14px;scroll-margin-top:96px}
 .hero.cmp:not(.open) p.hv{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.hero.cmp:not(.open) .today{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .hero .hbtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:40px;margin:0 0 10px;font:600 .78rem var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:pointer}
-.thread.cmp:not(.open) ol{display:none}
-.thread.cmp h3{cursor:pointer}
-.thread.cmp .tbtn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 12px;margin:0 0 8px;font:600 .78rem var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:pointer}
-h2.sh.cmp{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;cursor:pointer}
-h2.sh.cmp .sbtn{display:inline-flex;min-height:36px}
-.sg-hide{display:none!important}
 }
-.hbtn,.tbtn{display:none}
 """
 
 JS = r"""
@@ -108,7 +89,7 @@ JS = r"""
     var want=anchor||dt;
     if(push!==false && location.hash.slice(1)!==want){history.replaceState(null,'','#'+want);}
     var el=anchor&&document.getElementById(anchor);
-    if(el){mopen(el);el.scrollIntoView();el.classList.add('flash');setTimeout(function(){el.classList.remove('flash');},1600);}
+    if(el){el.scrollIntoView();el.classList.add('flash');setTimeout(function(){el.classList.remove('flash');},1600);}
     else window.scrollTo(0,0);
   }
   sel.addEventListener('change',function(){show(sel.value);});
@@ -116,63 +97,18 @@ JS = r"""
   next.addEventListener('click',function(){var i=dates.indexOf(sel.value);if(i>0)show(dates[i-1]);});
   window.addEventListener('hashchange',function(){var p=parse(location.hash.slice(1));show(p.d,p.a,false);});
   document.addEventListener('keydown',function(e){if(/SELECT|INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click();});
-  /* ---- 手機閱讀模式：精簡／完整、卡片點開、區塊收合（CSS 只在 ≤768px 生效，桌面不受影響） ---- */
-  var MQ=window.matchMedia('(max-width:768px)'),MKEY='di-mode',mode='compact';
-  try{mode=localStorage.getItem(MKEY)==='full'?'full':'compact';}catch(_){}
-  var nav=document.querySelector('.nav'),mbtn=document.createElement('button');
-  mbtn.type='button';mbtn.className='mbtn';nav.appendChild(mbtn);
-  var tg=[];  // {el, btn, o, c}
-  function mk(cls,txt){var b=document.createElement('button');b.type='button';b.className=cls;b.textContent=txt;return b;}
-  function paint(t){var o=t.el.classList.contains('open');t.btn.textContent=o?t.c:t.o;t.btn.setAttribute('aria-expanded',o?'true':'false');}
-  function setOpen(el,o){el.classList.toggle('open',o);for(var i=0;i<tg.length;i++)if(tg[i].el===el)paint(tg[i]);}
-  function flip(el){setOpen(el,!el.classList.contains('open'));}
-  function reg(el,btn,o,c){var t={el:el,btn:btn,o:o,c:c};tg.push(t);paint(t);}
+  /* ---- 手機閱讀模式：只收合「今日判讀」長段（CSS 只在 ≤768px 生效；卡片與持續追蹤完整顯示） ---- */
   days.forEach(function(day){
-    [].forEach.call(day.querySelectorAll('.card'),function(card){
-      card.classList.add('cmp');
-      var b=mk('cbtn','');card.querySelector('.tags').appendChild(b);reg(card,b,'展開 ▾','收合 ▴');
-      b.addEventListener('click',function(e){e.stopPropagation();flip(card);});
-      card.querySelector('h3').addEventListener('click',function(){if(MQ.matches)flip(card);});
-    });
     var hp=day.querySelector('.hero p');
-    if(hp){var hero=hp.parentNode;hero.classList.add('cmp');hp.classList.add('hv');
-      var hb=mk('hbtn','');hp.parentNode.insertBefore(hb,hp.nextSibling);reg(hero,hb,'看完整判讀 ▾','收起判讀 ▴');
-      hb.addEventListener('click',function(){flip(hero);});}
-    [].forEach.call(day.querySelectorAll('.thread'),function(th){
-      if(!th.querySelector('ol'))return;
-      th.classList.add('cmp');
-      var tb=mk('tbtn','');var d=th.querySelector('.desc');th.insertBefore(tb,d?d.nextSibling:th.querySelector('ol'));
-      reg(th,tb,'展開 ▾','收合 ▴');
-      tb.addEventListener('click',function(){flip(th);});
-      th.querySelector('h3').addEventListener('click',function(){if(MQ.matches)flip(th);});
-    });
-    [].forEach.call(day.querySelectorAll('h2.sh'),function(h){
-      var grp=[],n=h.nextElementSibling;
-      while(n&&!n.matches('h2.sh')){grp.push(n);n=n.nextElementSibling;}
-      h.classList.add('cmp');h._grp=grp;
-      var sb=mk('sbtn','收合 ▴');h.appendChild(sb);h._sb=sb;
-      h.addEventListener('click',function(e){if(MQ.matches&&!e.target.closest('a'))toggleSec(h);});
-    });
+    if(!hp)return;
+    var hero=hp.parentNode;
+    hero.classList.add('cmp');hp.classList.add('hv');
+    var hb=document.createElement('button');hb.type='button';hb.className='hbtn';
+    hp.parentNode.insertBefore(hb,hp.nextSibling);
+    function paint(){var o=hero.classList.contains('open');hb.textContent=o?'收起 ▴':'看全文 ▾';hb.setAttribute('aria-expanded',o?'true':'false');}
+    paint();
+    hb.addEventListener('click',function(){hero.classList.toggle('open');paint();});
   });
-  function toggleSec(h,open){
-    var closed=open===undefined?!h._closed:!open;h._closed=closed;
-    h._grp.forEach(function(x){x.classList.toggle('sg-hide',closed);});
-    h._sb.textContent=closed?'展開 ▾':'收合 ▴';h.setAttribute('aria-expanded',closed?'false':'true');
-  }
-  function applyMode(m,save){
-    mode=m;var o=m==='full';
-    tg.forEach(function(t){setOpen(t.el,o);});
-    [].forEach.call(document.querySelectorAll('h2.sh.cmp'),function(h){toggleSec(h,!(m==='compact'&&/--threads$/.test(h.id)));});
-    mbtn.textContent=o?'全部收合':'全部展開';mbtn.setAttribute('aria-pressed',o?'true':'false');
-    if(save){try{localStorage.setItem(MKEY,m);}catch(_){}}
-  }
-  mbtn.addEventListener('click',function(){applyMode(mode==='full'?'compact':'full',true);});
-  applyMode(mode,false);
-  function mopen(el){   // 用 #錨點 或相關連結跳到某張卡／某個區塊時，自動展開它
-    if(!el)return;
-    if(el.classList.contains('cmp')&&el.classList.contains('card'))setOpen(el,true);
-    if(el.matches&&el.matches('h2.sh.cmp'))toggleSec(el,true);
-  }
   var p0=parse(location.hash.slice(1)); show(p0.d||dates[0],p0.a,false);
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a.lnk'); if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey)return;
