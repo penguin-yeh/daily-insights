@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-06",
+  "label": "12/06（日）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-06.html",
+  "verdict": "今天後量子這條線最需要按住的，不是再把 Cloudflare 2029→2027 寫一遍——那和 12/04、12/05 是同一篇，只續列。新的是 Anthropic 與 OpenAI 發了聯合聲明，但摘要只說他們針對近期密碼學研究「表態」，沒有摘錄結論，不能寫成哪一條演算法已被宣布破解。同日進 Top 的「P-256 大概不行了」是觀點文章，比昨天只出現在導言的謠言討論更進一步，但仍然待確認。延伸閱讀裡那篇 Cloudflare「仍然安全」，其實是 12/02 已經記過的同一文。工具面上，Mistral 推出專攻大型既有程式碼庫的編碼代理 Vibe；TechNews 則談到 AI 應用建構工具讓非工程師也能做軟體、企業要重估資安。LessWrong 批評 Anthropic 言行不一，巴西則就 YouTube 假 AI 醫生向 Google 追討責任——都還不是裁罰或判決。輝達這條線比昨天重：公司宣布因董事會調查而延後申報季報，黃仁勳也同意 12 月 10 日再去眾議院情報委員會；「結束 11 天去職風波」只是文章表述，風波不能寫成已經結束。台積電那邊，報導把鳳凰城擴廠寫成 2,650 億美元，魏哲家說沒有多餘晶圓可分。花蓮被指有 5 處開出同票，驗票還在進行，不是已經翻盤。檔期上，Prime Video《激戰夜店 2》訂在 2027-03-31，《仙劍奇俠傳四》重製版中國上市是 2027-05-28。（以上是我的分析觀點。）",
+  "learned": "聯合聲明和「某條曲線大概不行了」可以同一天出現，仍要先問摘要有沒有寫出結論；沒寫就不要補。同一篇澄清或同一則觀點被延伸閱讀再掛出來，要先對是不是舊文。公司「宣布延後申報」比「外界質疑遲交」更進一步，但調查中不是已經定罪；選務爭議先記下是誰指出、選委會有沒有說明，說明內容沒摘錄就不要編。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "聯合聲明和「P-256 大概不行了」都進了 Top：先記表態，不要寫成密碼已被攻破",
+      "analysis": "Anthropic 與 OpenAI 發表聯合聲明，回應近期密碼學研究進展，在 Hacker News 上有 828 讚、610 則留言。摘要只寫他們「表態」，沒有摘錄聲明結論，因此不能寫成兩家公司宣布某條曲線或某種後量子方案已被攻破。同日一篇文章主張，廣泛使用的 P-256 橢圓曲線安全性可能已受到嚴重質疑（HN 189 讚、93 則留言）；這是作者觀點，不是標準組織或官方的失效宣布。12/05 軟體區導言曾提到「ECC P-256 被破解」的謠言討論，當時沒有進 Top；今天這則進了 Top，仍然待確認。另有一篇 DKIM 與 2008 年 Debian OpenSSL 弱隨機數漏洞（CVE-2008-0166）的二十週年回顧，談的是舊事件與郵件簽章基礎設施，不是今天新披露的攻擊。Cloudflare 把全面後量子期限從 2029 提前到 2027，與 12/04、12/05 是同一網址，本日只續列。延伸閱讀再列出 Cloudflare〈Post-quantum cryptography is still safe〉，那篇在 12/02 已經記過：當時的結論是所述攻擊條件不切實際、現行加密連線仍然安全，不是今天的新保證。",
+      "view": "我覺得今天最容易寫過頭的，就是把「聯合聲明」和「P-256 大概不行了」收成同一則「密碼已被破解」。聲明沒有被摘錄結論；P-256 那則再熱，也還是一篇論證。Cloudflare 的 2027 期限和「仍然安全」都是舊文重掛，不用再當新消息。DKIM 那則可以放在旁邊當背景，但不要寫成新的大規模漏洞事件。",
+      "lesson": "進了 Top 的觀點，比只出現在導言的謠言更值得進時間軸，但不自動升級成既成事實。同一篇澄清被延伸閱讀再列一次，要先對是不是舊文。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Anthropic 與 OpenAI 聯合聲明（原文）",
+          "href": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "Hacker News 討論（聯合聲明）",
+          "href": "https://news.ycombinator.com/item?id=50775641"
+        },
+        {
+          "title": "Yes, P-256 is probably cooked（原文）",
+          "href": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-05",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-04",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🛠️",
+      "headline": "Mistral 推出專攻大型既有程式碼庫的編碼代理 Vibe",
+      "analysis": "Mistral 推出編碼代理 Vibe，定位是處理大型、複雜的既有（legacy）程式碼庫，而不是只在小型、乾淨的示範專案上展示能力；Hacker News 上有 302 讚、114 則留言。摘要把它寫成跟進 Anthropic Claude Code、OpenAI Codex 的競爭動作，這是競爭描述，不是一份已經跑過的基準對決。同日 TechNews 轉述外媒觀察：AI 應用建構工具正讓非工程師也能快速打造軟體，同時放大權限控管與企業機密外洩的風險，迫使資安團隊重估傳統以工程師為中心的防護模型。這是趨勢觀察，沒有點名特定產品，也不是已經爆發的事故。Show HN 上的 D20 Bench 則用程式碼自動評分，評估大型語言模型擔任《龍與地下城》第五版遊戲主持人的規則判定與敘事表現；目前只有 8 讚、1 則留言，是垂直基準測試，不是官方 D&D 產品。Amazon 六頁文件那則今天只出現在延伸閱讀，與前幾天同一文，不另當新消息。",
+      "view": "我覺得 Vibe 今天值得留下的是它的定位：對著「chonky」的舊代碼，而不是又一個玩具專案的展示。不要順便寫成它已經贏過 Claude Code 或 Codex。應用建構工具那則很容易被寫成「人人都能寫程式、企業資安已經垮了」；摘要只說風險上升、模型要重估。D20 Bench 可以當作評測往情境化走的例子，熱度不高，不必寫成新的產業標準。",
+      "lesson": "新代理先記它宣稱要解決的場景，不要把「被視為跟進誰」寫成評測結果。把非工程師也能做軟體，和「已經發生外洩」分開。",
+      "threads": [
+        "agent-infra",
+        "human-role"
+      ],
+      "sources": [
+        {
+          "title": "Mistral Vibe（產品頁）",
+          "href": "https://mistral.ai/products/vibe/"
+        },
+        {
+          "title": "TechNews（AI 應用建構工具與企業資安）",
+          "href": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/"
+        },
+        {
+          "title": "Show HN：D20 Bench",
+          "href": "https://d20bench.com"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-05",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "⚖️",
+      "headline": "LessWrong 說 Anthropic 沒對上自己的理想；巴西則要 Google 為假 AI 醫生負責",
+      "analysis": "一篇發表於 LessWrong 的文章批評 Anthropic 在安全與倫理承諾上言行不一，在 Hacker News 上有 224 讚、154 則留言。這則評論和同日那份 Anthropic／OpenAI 聯合聲明剛好形成對照，但兩者不是官方互相回應，也不能把「言行不一」寫成已證實的結論。另一則是巴西當局就 YouTube 上大量冒充醫師、提供醫療建議的 AI 生成帳號與影片，向 Google 追討責任（HN 125 讚、37 則留言）。摘要把它視為監管機構要求平台為 AI 生成內容負責的最新案例，但沒有寫罰鍰金額、處分結果或訴訟進度。",
+      "view": "我覺得這兩則不該被收成「AI 公司今天被定罪了」。LessWrong 那篇是社群評論；巴西那則是追討責任的主張，還不是判決。聯合聲明談的是密碼學研究，跟「有沒有活在自己的理想裡」不是同一句話，並放就好，不必硬折成因果。",
+      "lesson": "問責新聞先分清這是評論、監管主張，還是已經做成的裁罰。平台責任和實驗室的理念之爭，可以同一天出現，但不要收成同一條判決。",
+      "threads": [
+        "anthropic",
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "LessWrong：Anthropic is not living up to its ideals",
+          "href": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+        },
+        {
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "href": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "📉",
+      "headline": "輝達說董事會在查、季報要延後；黃仁勳 12 月 10 日還要再去情報委員會",
+      "analysis": "TechNews 報導，輝達宣布由於董事會正調查執行長黃仁勳本人及潛在的出口管制違規問題，公司將無法依原訂時程向美國證管會申報季度財報。這比 12/05 天下「質疑為何遲交」、當時未寫公司說明，往前走了一步：今天寫的是公司宣布。調查仍在進行，「違規」不是已經認定的事實，摘要也還是沒有原訂日期。同日另一則引述彭博社：黃仁勳已同意在 2026 年 12 月 10 日出席美國眾議院情報委員會的閉門聽證會。摘要稱這是他「近期第二度」赴國會作證，但既有紀錄已有 12/02 約 7 小時的閉門約談，以及美東 12 月 3 日（週四）的參議院公開場，計次待確認，三場應並記，不要收成同一場。商周另把約 3 小時的參議院聽證拆成「8 大攻防」，焦點寫在晶片經層層轉售、「客戶的客戶的客戶」難以追蹤；這與 12/04「7 大交鋒」、12/05 走私說法轉變並記，不能用來結束「確實有走私」那則待確認。同一篇 TechNews 還把週四聽證寫成「結束長達 11 天的去職風波」，那是文章表述，待確認，不要把領導權風波寫成已經結束。",
+      "view": "我覺得今天真正新的是兩件可核對的事：公司說季報要延、12 月 10 日還有一場眾議院情報委員會閉門聽證。董事會調查要進時間軸，但不要寫成已經查到違規。「第二度」如果和我們已記的兩場對不上，就標待確認，而不是為了配合標題去刪一場。「去職風波結束」這種句子，和還在延後的財報、還要再去的聽證放在一起，先不要採信。",
+      "lesson": "從「外界質疑遲交」到「公司宣布無法依原訂時程申報」，是一層新資訊，但仍不是結案。新的聽證行程要和舊的場次並放；計次對不上就標待確認，不要改寫歷史。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（輝達延後申報季度財報）",
+          "href": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/"
+        },
+        {
+          "title": "TechNews（黃仁勳 12/10 眾議院情報委員會）",
+          "href": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/"
+        },
+        {
+          "title": "商業週刊（聽證「客戶的客戶的客戶」）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WZzJpaTRLUlhlNGhqdFVXcmp5SGlNX3dXMURkTW9Ebmw2QmNtdmE3VG9OdDZfdXRHN3ZfbEwyRGtYY1lGNVpEcDdFck1qRlNYQjhxUjdNUGpTMzhCaVNuS3JB?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-05",
+          "id": "i3"
+        },
+        {
+          "date": "2026-12-04",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-02",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "花蓮被指有 5 處開出同票：先記下這個說法，不要寫成已經翻盤",
+      "analysis": "三立新聞報導，花蓮縣長選舉落敗的張峻競選總部指出，有 5 處投票所出現他與游淑貞「票數完全相同」的狀況；文中寫中選會、縣選委會已做出說明，但沒有摘錄說明內容。花蓮地院已啟動驗票，近 17 萬張選票須於 20 日內查驗完畢，並再次提到選票袋遭拆封等爭議。這與 12/05 驗票首日新城鄉兩處投票數比領票數多 1 張、彌封票袋 11 包變 7 包、張峻得票增加，是同一條驗票線的後續，仍然不是結果已經翻盤。同日自由時報報導，行政院長卓榮泰稱上任以來第 11 次對立法院通過的法案不副署，連同普發現金 2 萬元爭議，累計擋下他認為違憲或不當的支出逾 1 兆元；台北市副市長李四川批評，若政院動輒不副署，「立院可以廢了」。另有報導稱國民黨選後不到一周線上入黨申請近千筆，並再傳主席鄭麗文去留與盧秀燕角力的檢討聲音——這與 12/01、12/03 的紀錄並記，不是已宣布請辭。綜合區導言與延伸閱讀還提到雲林首波驗票「一票之差擴大為二票，結果未翻盤」，以及林口出現台北市大安區有效票袋，都沒有進入本日 Top 正文。",
+      "view": "我覺得「5 處同票」今天該留下，但要寫成競選總部的指出，而不是已經確認的開票事實。選委會「已說明」卻沒摘內容，就不要幫忙編說明。驗票時程還是 20 日內，不是已經驗完。不副署這則是制度線，數字是「第 11 次」和「逾 1 兆元」，不要順便補一張沒列出的法案清單。雲林和林口那些，導言有、條目沒有，我只放在來源註記。",
+      "lesson": "選務爭議先寫是誰指出、有沒有被摘要的官方說明，再寫驗票時程。沒進 Top 的延伸閱讀，不要拿來結束前幾天的待確認。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "三立新聞（花蓮 5 處同票）",
+          "href": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04MElHRV9xck5PUkdHVHBZTkY0OHR3XzZpRXg3bTVqT2hzakUxS3BhZ1ZhVGpYNGJxdHBXLXFXc0xCQk81WldZTNIBTEFVX3lxTE85UXZtX0FPeDJvSEc3V25La2JGOWV4LTFDckRVMkw2bTBMQ1pVNXJKSXUxMXFKd1FDQlVPS1p2cW9LWkozS2hjeVg5eWg?oc=5"
+        },
+        {
+          "title": "自由時報（卓榮泰第 11 次不副署）",
+          "href": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3MTRfaGtVTDF3c3RDeS1JX1pmT1Z0V2EtRDJqaW5RYVRaNzVLdVVlTG1KQ2lwaVBlT3lHVVVfNHg4UVFjSnJNMy1oWDh1c2txaXQzblZJU3VXbGVhX0JYU21SUmFzS1AxQlHSAW9BVV95cUxNVU5NWFpmTVhydGtRemphY0Y2aVVFWWlDRndjVC1DbjRhOG51Q3ZuekgtbFVNcHQ2VnlVa3ZzOG1zdW1CbWZmS1YtM2dmbUFkZnpPUmdMV2RGNU1zeHgzaTliSTM2NnJVc041dEtZQlE?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-05",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-04",
+          "id": "i5"
+        },
+        {
+          "date": "2026-12-03",
+          "id": "i5"
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "icon": "🏭",
+      "headline": "魏哲家在鳳凰城說：沒有多餘晶圓可分你們了",
+      "analysis": "天下雜誌報導，台積電董事長魏哲家在美國鳳凰城第五座晶圓廠動土典禮上說「我沒晶圓分你們了」，並寫先進製程產能持續吃緊。所謂「三大策略轉折」，摘要沒有列出內容，不能自行補上。同日 TechNews 把這場動土寫成總額 2,650 億美元的擴廠案，並與黃仁勳週四出席參議院銀行委員會公開聽證對照；2,650 億是報導中的規模數字，第五座廠動土本身在 12/05 已記。天下那則「群聯認為 AI 瓶頸在記憶體而非 GPU」，與 12/02 是同一網址，本日只續列，不再當新觀點。商周封面故事另談 2027 年表面繁榮下的隱憂，包括台股高點震盪、K 型分配與外熱內冷，沒有給出具體點位，也不能用來結束既有的點位待確認。",
+      "view": "我覺得今天能核對的是魏哲家這句話，以及報導把擴廠規模寫成 2,650 億美元。產能吃緊是這句話要表達的意思，但「三大轉折」沒列就不要猜。群聯那則已經在 12/02 記過，重掛就續列。封面故事可以當氣氛，不要把它寫成新的指數預測。",
+      "lesson": "同一座廠的後續報導，要分開「新的引言或金額」和「已經記過的動土」。舊文重掛的觀點不要再當首見。",
+      "threads": [
+        "semi-capacity",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "天下雜誌（魏哲家：沒有多餘晶圓可分）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNaWR2TWl0aDBYcVA4b1pXNnRvNTNVeUh1b3VFYVpqRTltR0tWS2VOOUpLU1l6aUhxZXVnMmU5QVRIMndVdVBuQzhxM3VKQQ?oc=5"
+        },
+        {
+          "title": "TechNews（鳳凰城擴廠與 2,650 億美元）",
+          "href": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-05",
+          "id": "i5"
+        }
+      ]
+    }
+  ]
+}
