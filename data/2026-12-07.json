@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-07",
+  "label": "12/07（一）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-07.html",
+  "verdict": "後量子這條線今天最容易寫錯的，是把 Cloudflare 2029→2027、Stripe 目標 12 月 31 日、以及「PQC 仍然安全」再當成新消息——這三篇都和前幾天同一網址，只續列。真正新進 Top 的，是 Meta 用 AI 輔助搜尋去重新評估 AEGIS-128L：他們說攻擊比既有公開分析更深、需要的資料更少。這是密碼分析的進展，不是宣布這支工業標準演算法已經在實務上被打穿，也和格基後量子不是同一條演算法。Varlock 今天寫成「收購」，但和 12/03「團隊加入」是同一篇，用詞仍待確認，不要當成另一筆交易。Hacker News 熱度最高的是騰訊混元 HyMath（732 讚），討論開源模型能不能當數學家信得過的助手；第二是 LLM 介面的「壞味道」（631 讚），焦點在好不好信任、好不好用。Purism 則把 Librem 5 v2 的處理器從 SpacemiT K1 換成 K3，為的是跟得上 Ubuntu 26.04 的 RVA23。輝達這條線，司法部長說目前沒有證據顯示黃仁勳或公司涉及犯罪——這句話要進時間軸，但不能拿來結束董事會調查、延後的季報，或取消 12 月 10 日的情報委員會聽證。華碩、仁寶發重訊說沒有停貨。台中市長驗票被指有 13 處同票，那是另一場選舉，不要和花蓮的 5 處收在一起。台灣人壽則說投保系統疑遭非法查詢。延伸閱讀裡，OpenAI 的助理 dot 擴大開放給 ChatGPT Plus；Netflix GlowNet 是 12/01 已記過的原文。（以上是我的分析觀點。）",
+  "learned": "同一網址的期限、澄清和產品說明，再上 Top 也只續列。AI 密碼分析要分開「分析推進了」和「已經被實務破解」。用詞衝突（收購／團隊加入）先並記，不要替當事人裁決。司法部長的「沒有證據」是表述，不是結案；不同縣市的同票爭議要分開記。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🔐",
+      "headline": "今天新的不是 2027 或 12 月 31 日，是 Meta 用 AI 把 AEGIS-128L 的分析又推進了一步",
+      "analysis": "Cloudflare 把全面後量子加密的期限從 2029 提前到 2027，Stripe 目標在 2026 年 12 月 31 日前讓相容客戶端在 Dashboard 與 API 使用後量子金鑰交換，以及 Cloudflare 解讀 Anthropic 格基研究、稱已知攻擊仍需不存在的量子電腦、現行連線仍然安全——這三篇都和前幾天已記錄的網址相同，本日只續列，不是新的期限或今天才做出的保證。真正新進 Top 的是 Meta 工程部落格：團隊用 AI 輔助搜尋重新評估高速加密演算法 AEGIS-128L，稱新的攻擊路徑能深入更多輪，且只需要先前公開分析一小部分的資料量。12/06 這則只出現在延伸閱讀的一行，今天才進 Top。這是密碼分析的進展，摘要沒有列出輪數或資料量，也不能寫成這支工業標準演算法已經在實務上被破解。它和後量子格基不是同一條演算法；導言把它和 Cloudflare「仍然安全」並列，是為了對照「同一類 AI 技術也能用來探防禦的邊界」，不是同一則結論。同日 Hacker News 上有網站討論橢圓曲線離散對數的實際破解進度（203 讚），這也不是官方宣布某條曲線已被攻破，可和 12/06 的 P-256 觀點並記，仍然待確認。Varlock 則是 12/03 已記的同一篇：今天摘要寫「收購」，當時寫「團隊加入」，用詞待確認，不要當成另一筆新交易。",
+      "view": "我覺得 2027 和 12 月 31 日不用再抄一遍。今天該留下的是 Meta 這則：AI 被用來把已知分析往前推，但推了多少，摘要沒給數字，就不要補。更不要寫成「加密已被攻破」。Varlock 的用詞先並放，等有金額或交割再更新，不必今天替它定性。",
+      "lesson": "舊文重掛只續列。密碼分析新聞先分清「比以前的論文更進一步」和「實務上已經不能用」。同一篇公司部落格前後用詞不一樣，先標待確認，不要裁決。",
+      "threads": [
+        "platform-sec",
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "Engineering at Meta（AEGIS-128L 的 AI 密碼分析）",
+          "href": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
+        },
+        {
+          "title": "Hacker News（How fast can you break an elliptic curve?）",
+          "href": "https://news.ycombinator.com/item?id=50785772"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-06",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-05",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🛠️",
+      "headline": "HN 最熱的是騰訊混元 HyMath，再來是怎麼避開 LLM 介面的壞味道",
+      "analysis": "Hacker News 當日熱度第一是騰訊混元（Hunyuan）團隊的 HyMath（732 讚、279 則留言），目標寫成讓開源模型成為數學家能夠信賴的研究助手。摘要自己也說，原始內文細節仍需查證原文，所以不能補基準數字、題目範圍，或寫成模型已經可以取代數學家。熱度第二是「LLM UI smells and how to avoid them」（631 讚、270 則留言），整理目前 AI 聊天與代理介面裡容易讓人困惑、或不信任的設計壞味道，以及改善方向。這和導言說的「焦點從能不能用，轉向好不好信任、好不好用」是同一條觀察，但它是一篇觀點整理，不是新產品，也不是產業普查。同日 Purism 宣布募資中的 Linux 手機 Librem 5 v2，把處理器從 SpacemiT K1 換成完整支援 RVA23 的 K3，因為 Ubuntu 26.04 LTS 及之後的 RISC-V 版本只支援 RVA23——這是硬體規格跟著系統基線改，不是新的 Linux 手機已經上市。延伸閱讀另提 OpenAI 的個人助理 dot 擴大開放給 ChatGPT Plus，不是本日 Top，功能細節不自行補。",
+      "view": "我覺得這兩則 HN 熱文的共同點是「信不信得過」，不是又一個跑分第一。HyMath 若只剩標題，就只記它要解決的問題；UI smells 則提醒：介面本身也會把信任用掉。Purism 換晶片這件事很小，但理由清楚，值得進時間軸。dot 沒進 Top，我只在延伸閱讀留下。",
+      "lesson": "談「可信的研究助手」或「可信的介面」，先看摘要有沒有方法或例子；沒有就不要補成績單。硬體規格若寫出了為什麼改，把那個為什麼留下即可。",
+      "threads": [
+        "ai-research",
+        "human-role"
+      ],
+      "sources": [
+        {
+          "title": "騰訊混元 HyMath（原文）",
+          "href": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        },
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "href": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        },
+        {
+          "title": "OMG! Ubuntu!（Purism Librem 5 v2 改用 SpacemiT K3）",
+          "href": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-06",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "📉",
+      "headline": "司法部長說目前沒有證據顯示黃仁勳或輝達犯罪：先記下這句話，不要當成結案",
+      "analysis": "美國司法部長公開表示，目前沒有證據顯示輝達或執行長黃仁勳涉及任何犯罪行為。摘要把它寫成「公開背書」、為延續數週的風暴「暫時畫下一個段落」，並稱相關股價追蹤合約隨即反彈。這些是文章表述和市場反應，不是起訴或不起訴處分的全文，也不能用來結束 11 月那些未證實報導、12/05 商周寫的走私說法轉變（仍待確認證詞原文）、董事會調查、延後申報季度財報，或取消 12 月 10 日已同意出席的眾議院情報委員會閉門聽證。同一則還寫：經濟部證實將嚴防台廠 AI 伺服器違規轉運中國——管制這條線並沒有解除。另一則是外傳輝達供應鏈調查導致華碩、仁寶暫停對外出貨，兩家公司發重訊澄清並無停止出貨，並稱相關報導是外媒誤解調查流程；不要寫成已經停貨。",
+      "view": "我覺得「目前沒有證據顯示犯罪」這句話今天必須進時間軸，但最容易寫錯的就是把它當成結案聲明。調查、延後的財報、12 月 10 日的聽證都還在。經濟部要嚴防轉運，和司法部長這句話是並放，不是互相取消。華碩、仁寶那則，留下的是重訊闢謠，不是停貨已經發生。",
+      "lesson": "政府官員的「目前沒有證據」，先當公開表述來記，不要自動結束其他還在進行的調查或行程。闢謠新聞寫的是「公司說沒有停」，不是「曾經停過」。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "Google News（美國司法部長公開表述）",
+          "href": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOOEpYYVo1T1VEV0hNVzlmOVhadWVGeHBZWWo0N0NqTkpDeHo0d09RNzREVm1DYzg0ZWlHcTdNTDZxME9NTzc0bTZaQ3NPYkoyR0xpb3dfbjVLQ3BnYkkzdzAyQTFFam9kWXoyZ1RoNnk2eDhrVTR6czhwMDhSRkRlY2RGb3ZodEtIRjZfZU9jOTR4X09YZ09VSUJmSG1xWTJUdl9vaHEtcXlEZGNKWWpWaGU3ZjZIdXBJaGF2dkRLZVVFVGhEREJzRG1pWW5HOVFlU1JtRHc1dG5kNm9HcWk1bHRNOWZlVTVsTVFoYk9Sbk5nZjdITVMtMU1aOXN5UENodm5rQWhRRDh5RnhQTjNXSXljWm5SRm1fa0JTXy0wam9BM1poMTJzMThrMEFtLW9MZXBhUXpTU01zbDAwMHd5R19rV2dETm5jYjNzeDhCOA?oc=5"
+        },
+        {
+          "title": "Google News（華碩、仁寶重訊澄清未停貨）",
+          "href": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNZUs3elRNZjBsczR2Z1BtcUJmejk1M2hUS2JwX05ydW5hSXB5ZHhtMnVhckxkNXJvTUdxOUw1aFpma2xiQVNqdzdscjZ0NnZ0UHJ1TDV2YVVWR0c0YjhBaTlNNDhtM29RemFqa1BaUmV0enBiekM3bnR4TXh4Q1B5cmRKV00tRnNJaWJ0M3kzOHhHdUVkTlUtN3JVRVFzSDJEYTRGaF9ELUhIUkZEcGZnVE5RRkZNMEpOTUZHU1RUQmE4LWYwZTlWS1JDb2pEeEY2X1FneUFNelo4UnZvNGpmUm5fcEs3Vm50MFNGLVRLc1lnZUZXYkE2U0Rlbk9lWld1MEltcDBLWWh1MWxwRVI1SHJlRV94aXJkS1dHbXNUaWdXWXRuU0ZqTGxPNlB5cGpva2lSWlhIdTZGVEU0elFldWRPZWhhVmdkTnlkOXF6dUlQZnlLa1R5NkZBWTVBbFZQbG9wUmI3VkptWDg3ajBzX0xoWmpzTmUwQ3g4dGhB?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-06",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-05",
+          "id": "i3"
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "icon": "🗳️",
+      "headline": "台中也被指有 13 處開出同票：這是另一場選舉，不要和花蓮收成同一則",
+      "analysis": "台中市長選舉驗票過程中，國民黨候選人江啟臣與民進黨候選人何欣純的陣營都要求中選會說明，為何有 13 處投開票所出現兩人票數完全相同的情況。摘要沒有寫中選會的調查結果，也不能寫成已經翻盤。這和 12/06 花蓮縣長選舉被指 5 處同票、以及 12/05 花蓮驗票首日的票數與票袋不符，是不同縣市、不同候選人，應分開記，不要收成同一則「選務同票風暴」。",
+      "view": "我覺得「又出現同票」很容易被抄成全國同一件事。今天該留下的是：台中、市長、13 處、江啟臣與何欣純。花蓮那條繼續走它自己的驗票，不要用台中去改寫花蓮，也不要用花蓮來證明台中。說明還沒被摘要出來，就不要幫忙編。",
+      "lesson": "同類型的選務爭議，先寫縣市、職稱、處數和是誰指出；沒有調查結論就不要提早收成同一套劇本。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（台中 13 處同票）",
+          "href": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOMEcxNTUxVmdrU0tKTkpZcjhPV1dGSG5ERTZJc1N4eF9sWlpPSENwTFJ1dGFpeUF4b2hKUEktNW9GR2VpSkJ6Z0w5V05yTktTTXRhTnd4LUUxTkhpLTU1VWcwR2w1SFlQcVFfSG9DanFsU3pBOWxOeC1lTTNHZTJzQy1FV0ZuWnhPanRITnd6QWpxNTVXeTEzeEtmbmU3aFo0TE9kR3kwUEdzb2hIUHNXTnNraEVWLXd4aEh4dFdOWXZzVUhiUDdsTHp1QjlDa1RJdVBVbTlxRkJ6VjlFUl9fYi1veE0wTkY5ck8tSUYzSkRzc011TzRoN0VtTjBWX1hlMTNFSWliYVVrSXl3UUdtdF9TM3J2NlJ4VjBQZ0NqQVR3d2d2MjFLX3F1SnRvZ09OSmk0X3BRMWpWaHRBa3M0d052X2NTdkhQSEVOaXlDdTZlN1FrTWtsSW1ZdTNUTUNOelVDRl9ldm9SWjB1THRrMV9iUnZQV1I0SE0w?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-06",
+          "id": "i5"
+        },
+        {
+          "date": "2026-12-05",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "⚠️",
+      "headline": "台灣人壽說投保系統疑遭非法查詢，不排除有保戶個資外洩",
+      "analysis": "台灣人壽週末發布重大訊息，證實保戶行動投保系統疑遭非法查詢，不排除有保戶個資外洩風險，並呼籲保戶提防任何自稱台壽人員的異常聯繫。摘要沒有寫外洩的範圍或筆數。同一時間「傳出」新光人壽也出現資安異常，這只是傳聞，待確認，不要當成已經證實的第二起事故。金管會已要求相關壽險公司檢討身分驗證機制。另有最高法院民事大法庭裁定：法人股東指派代表人出任董監事，若因此造成財報不實，法人股東須與代表人負連帶賠償責任——這是一則公司治理的裁定，和壽險資安不是同一條線，只並記在今天的財經版面。",
+      "view": "我覺得台壽這則該留下的是「疑遭非法查詢」和「不排除外洩」，而不是已經可以寫出外洩了多少人。新光那句沒有被寫成公司自己的重訊，就先標待確認。大法庭裁定可以進日報，但不必硬跟資安事件折在一起。",
+      "lesson": "資安事故先抄公司自己承認的範圍：疑、不排除、呼籲防詐。傳聞中的第二家，沒有重訊就不要升級成已證實。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Google News（台灣人壽投保系統疑遭非法查詢）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZTlBpdndQbUQ2cG1zaEF0WkpBaDRwd1lZX3JubEs2UWFRWTZFbmE5cUJ5Q2hGQ2V0ZG5qc0pRblVTVEduY1hHekRzZHM5bGxBRFlWc205VmlwTF82dXRN?oc=5"
+        },
+        {
+          "title": "商業週刊（法人股東財報不實連帶賠償裁定）",
+          "href": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAycGhqdkVnTXZVcGpURjVpTG51Ny04UVd0VGVrYWtzdEgtOG1XMXF5NTlhSkRqanpsVWk5Rm04ZlZTMHNVWlhwTWlRaTFGb3NRZlNHTW5STHJqN0wzTlhkc3Q5WWtGWkhLU1pGRHVZVERVUU5NdFE?oc=5"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
