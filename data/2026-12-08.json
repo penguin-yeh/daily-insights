@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "label": "12/08（二）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-08.html",
+  "verdict": "今天資安最熱的是 TeamViewer 官方公告 TV-2026-1017：一條可串聯利用的漏洞鏈。同一天 Linux 核心還有兩則老問題，一個是 4.11 之後無特權本機使用者可劫持 TCP 連接埠，一個是 Orca 揭露藏了約 21 年、特製 IPv6 封包可繞過防火牆。三則都只記公告與影響描述，不寫利用步驟。後量子這條線，新的是一篇以訃聞形式寫的 P-256 文章，標題寫「正式走入歷史」——這是文章形式，不是 NIST 官方廢止，也不等於曲線已被破解；它接在 12/05 導言謠言、12/06 觀點、12/07 ecdlp.live 後面，仍待確認。Cloudflare 2029→2027 和 Stripe 年底前的後量子金鑰交換，是前幾日同文，只續列。開源面上，Cohere 推出開放權重語音辨識 Transcribe 2；Meta 把 Velox 捐給 Linux 基金會。延伸閱讀另有 Meta 的 ASEA：協調代理人上線四個月，貢獻約三分之二產能效率目標。GitHub Actions 有服務中斷，AWS 則示範用 MSK 加 Lambda 取代自寫的 Kafka consumer loop。商業面，特斯拉與 SpaceX 終止合併談判；商周寫輝達 20 年來首度延後季報，連台灣出貨都被重新清查；國票金與彰銀傳出要合併、規模上看 4 兆。雲林縣長驗票首日查了 81 個票匭，兩邊對票數的說法不一樣。（以上是我的分析觀點。）",
+  "learned": "漏洞新聞只記公告編號、影響描述和來源，不補利用步驟。用訃聞形式寫的曲線文章，不要寫成標準機構已經廢止或密碼已經被破解。同一網址的期限再上 Top，只續列。延伸閱讀裡的新數字（例如 ASEA 的三分之二）可以進時間軸，但要標明不是 Top。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🛡️",
+      "headline": "TeamViewer 公告了一條可串聯的漏洞鏈：先記編號，不要補利用步驟",
+      "analysis": "Hacker News 當日討論度最高的是 TeamViewer 官方資安公告 TV-2026-1017，揭露一條可被串聯利用的漏洞鏈。熱度欄寫 517 讚、140 則留言；摘要寫 514 讚，數字不一致，待確認。摘要說這類漏洞若被惡意利用，可能讓攻擊者取得遠端系統控制權——這是風險描述，不是已經發生的入侵，也不該補上怎麼串聯。同一天另有兩則 Linux 核心老問題：研究者指出，自核心 4.11 之後，沒有特殊權限的本機使用者可以劫持其他程序正在使用的 TCP 連接埠；Orca Security 則揭露一個藏了約 21 年的缺陷，攻擊者可透過特製 IPv6 封包繞過防火牆規則。兩則是不同問題，分開記，同樣不寫利用步驟。GitHub Actions 也有服務中斷，狀態頁事件編號 53t083fsgv4t；摘要沒有寫中斷多久、影響哪些流程，或是否已經恢復。",
+      "view": "我覺得今天該留下的是公告編號和「可串聯」這個描述，而不是把風險寫成已經被攻破的事故。Linux 那兩則適合放在旁邊，提醒基礎元件也可能有長年舊債，但不要合成一個「核心全面失守」的結論。GitHub Actions 中斷可以記，細節不夠就不要補時長。",
+      "lesson": "漏洞鏈新聞先抄官方編號和它說的影響；「可能」不要寫成「已經」。不同的核心缺陷要分開，利用步驟一律不寫。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "TeamViewer 資安公告 TV-2026-1017",
+          "href": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        },
+        {
+          "title": "Hacker News（Linux 核心 TCP 連接埠）",
+          "href": "https://news.ycombinator.com/item?id=50800677"
+        },
+        {
+          "title": "Orca Security（21 年 Linux 核心 IPv6 缺陷）",
+          "href": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i2",
+      "icon": "🔐",
+      "headline": "P-256 被寫成訃聞：這是文章形式，不是 NIST 宣布廢止，也不等於已被破解",
+      "analysis": "一篇以訃聞形式撰寫的技術文章，宣告被廣泛用於 TLS、數位簽章的 NIST 標準橢圓曲線 P-256 走向生命週期終點，並呼應產業加速轉向後量子密碼。熱度欄寫 HN 335 讚、126 則留言；摘要寫 331 讚，待確認。這不是 NIST 官方宣布廢止這條曲線，也不是宣布它已被破解。它可以和 12/05 軟體區導言裡的「ECC P-256 被破解」謠言、12/06 進了 Top 的「P-256 大概不行了」觀點、以及 12/07 ecdlp.live 對橢圓曲線離散對數進度的討論並記，仍然待確認。Cloudflare 把全面後量子期限從 2029 提前到 2027，與前幾天是同一網址，本日只續列。Stripe 年底前讓相容客戶端在儀表板與 API 使用後量子金鑰交換，今天只出現在延伸閱讀，也是已記原文。延伸閱讀再列的 Meta AEGIS-128L 研究，是 12/07 已進 Top 的密碼分析，和 P-256 不是同一條演算法。",
+      "view": "我覺得「訃聞」這個寫法很容易被抄成「NIST 已經宣布 P-256 結束了」。摘要說的是文章以訃聞形式宣告，主詞是這篇文章，不是標準機構。舊的期限和舊的「仍然安全」澄清不用再當新消息。AEGIS 那則如果只是延伸閱讀重掛，就指回昨天。",
+      "lesson": "標題用了「正式走入歷史」，仍要看它是評論文章還是官方公告。曲線的訃聞、觀點和謠言可以同一條線上並記，但不要升級成已被破解。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "P-256 訃聞文章（原文）",
+          "href": "https://www.int08h.com/post/p-256-obituary/"
+        },
+        {
+          "title": "Hacker News 討論（P-256 訃聞）",
+          "href": "https://news.ycombinator.com/item?id=50794739"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-07",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-06",
+          "id": "i1"
+        },
+        {
+          "date": "2026-12-05",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "🛠️",
+      "headline": "Cohere 把語音辨識做成可下載的開放權重；Meta 則把 Velox 交給中立基金會",
+      "analysis": "Cohere 發布 Transcribe 2，一款開放權重的語音辨識模型，開發者可以下載權重、在自己的基礎設施上部署，而不是只能透過雲端 API。熱度欄寫 HN 207 讚、75 則留言；摘要寫 202 讚，待確認。摘要沒有基準分數或語言清單，不要補。同日 Meta 宣布把開源的統一查詢執行引擎 Velox 捐贈給 Linux 基金會，並計畫成立獨立的 Velox Foundation，引入廠商中立的治理。這是治理安排，摘要沒有寫捐贈是否已經完成交割。延伸閱讀另有一篇 Meta〈從領域專家到AI代理人〉：ASEA 協調代理人上線四個月，就貢獻了約三分之二的產能效率目標，談的是廣告推論叢集優化。ASEA 不是本日 Top，這一行數字可以記，但要標成延伸閱讀，也不要補代理人架構。AWS 架構部落格則示範，把手寫、自行維運的 Kafka consumer loop，改成 Amazon MSK 搭配 Lambda event source mapping；文章說列出三個容易誤解的行為，摘要沒有列出那三點。",
+      "view": "我覺得 Cohere 這則的重點是「開放權重、可自架」，不是一個新的準確率冠軍。Velox 是資料執行引擎的治理，不要和 ASEA 這個廣告推論的協調代理人收成同一件事。ASEA 的「三分之二」可以留下，但要寫明它來自延伸閱讀。",
+      "lesson": "開放權重先記能不能下載、在哪裡跑；治理捐贈先記交給誰、是否只是計畫。延伸閱讀的效率數字要標來源層級，不要寫成 Top 新聞。",
+      "threads": [
+        "model-price",
+        "agent-infra"
+      ],
+      "sources": [
+        {
+          "title": "Cohere Transcribe 2（原文）",
+          "href": "https://cohere.com/blog/transcribe-2"
+        },
+        {
+          "title": "Engineering at Meta（Velox 捐贈 Linux 基金會）",
+          "href": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+        },
+        {
+          "title": "AWS Architecture Blog（MSK 與 Lambda 取代 Kafka consumer loop）",
+          "href": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "📉",
+      "headline": "特斯拉與 SpaceX 終止合併談判；輝達則被寫成 20 年來首度延後季報",
+      "analysis": "據美聯社與《華爾街日報》（經 Hacker News）報導，特斯拉與 SpaceX 已結束雙方原本傳出的合併談判。摘要沒有寫終止原因或條款。這可以對照 11/01 雙方證實各自成立特別委員會研議合併，當時寫市值上看 3.5 兆美元、仍需過公司治理與監管審查。熱度欄寫 HN 299 讚、492 則留言；摘要寫 297 讚、484 則留言，待確認。另一則是商周：輝達出現公司成立 20 年來首次延後提交季度財報，並指連台灣地區的晶片出貨紀錄都被納入重新清查。這和 12/06 公司宣布因董事會調查而無法依原訂時程申報季報是同一條延後，今天多了「20 年來首度」和「台灣出貨紀錄也被清查」。它不能拿來結束 12/07 司法部長「目前沒有證據顯示犯罪」的表述，也不能把調查寫成已經有結論。商周「客戶的客戶的客戶」那篇與 12/06 同一網址，本日只續列。",
+      "view": "我覺得合併談判終止要記成「結束了原本傳出的談判」，不要補一個沒寫出來的原因。輝達這則值得留下的是兩個新措辭：20 年來首度、台灣出貨紀錄。延後本身前兩天已經記過，不要寫成今天才第一次延後，也不要寫成結案。",
+      "lesson": "談判從「研議」走到「終止」，中間沒有原因就不要編。延後財報的後續報導，先找它比前幾天多了哪一句。",
+      "threads": [
+        "nvidia-financing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News（特斯拉與 SpaceX 終止合併談判）",
+          "href": "https://news.ycombinator.com/item?id=50794287"
+        },
+        {
+          "title": "商業週刊（輝達 20 年來首度遲交季報）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XbExMc3hBZjJJcWtTRzROMWFXa1JieFZFNlJXTmN3SmFoSVNjbm1RMi1QZTNnM3RVSHJScVhWUnNMcFU5U1kyYkFPY1dhZzREVXdWb0gtZXI0V3N5NU9oemZ3?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-07",
+          "id": "i3"
+        },
+        {
+          "date": "2026-12-06",
+          "id": "i4"
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "雲林驗票首日查了 81 個票匭：兩邊對票數的說法不一樣，還不是翻盤",
+      "analysis": "雲林縣長選舉驗票進入第一天，法院當日完成 81 個票匭的查驗。張嘉郡一方的律師團指出，部分票匭出現票數溢領；對手劉建國陣營則表示，所查驗的票匭票數普遍減少。雙方對驗票結果的解讀明顯不同，摘要沒有寫最終歸屬，不能寫成已經翻盤。這接在 12/03 所記「驗票訂於 12 月 7 日」，以及 12/06 延伸閱讀裡「一票之差擴大為二票，結果未翻盤」——後者當時不是 Top，仍待確認。12/01、12/04 關於名冊與備用空白票下落的紀錄，今天這則沒有結清。同日金融面，天下寫國票金控與彰化銀行傳出合併，整併後資產規模合計上看 4 兆元，並問會不會「虛胖」；這是傳聞，不是已完成的合併。台新與新光銀行 2027 年 1 月 1 日合併則是 12/02 同文，續列。",
+      "view": "我覺得雲林今天該留下的是：首日、81 個票匭、兩邊說法相反。不要幫任何一方下結論。國票與彰銀的「4 兆」是傳出的合計規模，標題裡的「虛胖」是提問。",
+      "lesson": "驗票新聞若兩邊解讀相反，就兩邊都記，不要選一邊當結果。傳出的合併和已經上路的合併要分開。",
+      "threads": [
+        "tw-election",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "Google News（雲林驗票首日，雙方說法不一）",
+          "href": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxObnRLYTZoeVp0aUN2eVZyazRkajBuM2VTQVJTNS1lZjY3Nkt2elhmSjkzY3QwR3hPcGw0Qmc1VWlMNTRDOFFtTUhmamx5UmktXy1lRDlrRnRsNlZPcjlsWXpSOWFndnRCZnpGeVJ5bncyaTNDTG1Nak9fcXNWRzctT3BnMm5MYXU4Qm9LMXVMTFdqeVFILXBHSmhKQzFsX1ZDeEVfVVgtUEQtU2pNenNDVkhzdjlzR3VoeFd4SUZzZjVOcGVqY2EtSXFBUTVYR1oxdFRyUGIxUHc4UGMybmtHT04xbW1HNXZhWlgxamNrdldxWlM0Ni1mTnF3WWZLNHNOc3VDajJZZXNweENrbzkxUF9rSVdVRlJXUHFQQ2EyaXlmbE40MVE5Q3RnYUJPdXBZSnlhN2d1MS1mb3Z4emVEOVNBV2VMRV9HQ1VhTVdORE1KNEI4eG16dEQtcmxzQzRSZkt5WGxpdm8tTVVHc0NMZUtvWUNTRTM3Z2JReDQ0aTZkOUE0a01Bb1Yyc3p3Z29QYlliRVNzRFBkcEJueHlQbXhzSjNEWXZTd1lDdFRraVpOS2RzWl9kVVRJQ09sVEhFT2NLN2tkd1J5RGtlNFBjX0RFWFhmUDNla3BIdFpoVjlKUUlxbEpvZm9NUVFaTGQ1?oc=5"
+        },
+        {
+          "title": "天下雜誌（國票金、彰銀傳出合併）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nUjMyRTR1WWpUbjc0ZVFCM0RJOWYybkJpandUTGEtTFJySGRlTlRLYnhWRVBYZmd5djQ3MzhCRU8ycENhT09RNXBKeXlKUQ?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-07",
+          "id": "i4"
+        },
+        {
+          "date": "2026-12-06",
+          "id": "i5"
+        }
+      ]
+    }
+  ]
+}
