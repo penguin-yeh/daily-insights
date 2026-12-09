@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-09",
+  "label": "12/09（三）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-09.html",
+  "verdict": "今天 HN 最熱的是 HashiCorp 官方論壇安全公告 HCSEC-2026-64，針對其 CI 系統「異常活動」說明與修補；但軟體區導言把它寫成「遭入侵」，用詞不一致，待確認。只記公告編號與供應鏈風險描述，不寫利用步驟。AI 對工程師這條線有兩則：LessWrong 回顧 Knuth 談 Claude 寫程式的講座，爭論在嚴謹正確性；Ask HN「我感到過勞了」則是工程師對 AI 興奮卻過勞的個人貼文。GitHub 官方部落格把 Copilot Fusion 寫成自家程式碼代理模型，官方稱 coding agent 評比第一、成本為同級三分之一（廠商自評），和 10/29 記的「路由模型」是同一產品名、不同網址。Cloudflare 統一 CLI `cf` 1.0 GA。Cloudflare 2029→2027、Stripe PQC、Amazon 六頁文件、阮一峰週刊 422 都是前幾日同文，只續列。台灣財經：核三再運轉計畫過關、核二將提計畫；外資單日賣超 249 億並從 0050、00981A 提款；另有輝達整座機房打包出貨、南韓 20 兆韓元四座晶圓廠、英特爾先進封裝搶 ASIC。政治面花蓮縣長驗票 2 天完成 111 票箱、多次異常，結果暫緩確定。（以上是我的分析觀點。）",
+  "learned": "同一則公告在導言和正文用詞不同（「遭入侵」對「異常活動」），就兩種都記並標待確認，不選比較聳動的那個。廠商自稱「評比第一」要標廠商自評。舊產品名換了新部落格，先對照過去的紀錄再決定是不是新東西。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🛡️",
+      "headline": "HashiCorp 的 CI 公告：正文寫「異常活動」，導言寫「遭入侵」，先並記",
+      "analysis": "Hacker News 當日最熱的是 HashiCorp 在官方論壇發出的安全公告 HCSEC-2026-64，針對其持續整合（CI）系統的異常活動進行說明與修補，熱度 745 讚、324 則留言。但同一頁的軟體區導言與手機版重點寫成 HashiCorp CI 系統「遭入侵」，和本則正文的「異常活動」不一致，待確認。摘要把重點放在供應鏈：Terraform、Vault 等工具被廣泛用於基礎設施自動化，CI 管線一旦出問題，影響面可能從單一公司擴散到整個生態；這是推論，摘要沒有寫受影響產品、版本或下游使用者。昨天 12/08 的資安焦點是 TeamViewer 公告 TV-2026-1017 與兩則 Linux 核心老問題。",
+      "view": "我覺得今天該留下的是公告編號，以及「異常活動」和「遭入侵」兩種說法同時存在。導言比較像編輯的概括，正文比較接近公告本身的措辭；在看到公告原文之前，不要把「遭入侵」當成已確認的事實。",
+      "lesson": "同一頁裡導言和條目用詞不同時，兩個都抄下來並標待確認。資安公告先記編號、它說的對象和影響描述，利用步驟一律不寫。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "HashiCorp 安全公告 HCSEC-2026-64（原文）",
+          "href": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+        },
+        {
+          "title": "Hacker News 討論（HashiCorp CI 系統安全性更新）",
+          "href": "https://news.ycombinator.com/item?id=50807594"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-08",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🧑‍💻",
+      "headline": "Knuth 談 Claude 寫程式、Ask HN 說「我感到過勞了」：一個問正確性，一個談疲憊",
+      "analysis": "LessWrong 一篇文章回顧計算機科學泰斗 Donald Knuth 針對 Claude 寫程式能力所做的講座與評論，HN 605 讚、455 則留言，摘要稱是今天留言數最高的單篇。摘要說爭論點集中在 AI 寫出的程式碼是否具備 Knuth 重視的嚴謹正確性與可證明性，還是只停留在「看起來能動」；摘要沒有摘錄 Knuth 本人的結論。另一則 Ask HN 貼文中，一位工程師坦承對 AI、代理式編程與前沿模型感到興奮，卻經歷職業生涯中前所未有的過勞，形容事情太多、變化太快；HN 583 讚、312 則留言。這是個人貼文，不是調查。The Pragmatic Engineer 談 Amazon 六頁文件被 AI 代寫代讀的那篇，與 12/04 同一網址，本日只續列。",
+      "view": "我覺得這兩則適合放在一起：一則從理論權威的角度問 AI 程式碼夠不夠嚴謹，一則從從業者的角度說工具變快、人跟不上。兩者都不是數據，不要寫成「工程師普遍過勞」或「Knuth 否定 AI」。",
+      "lesson": "回顧文章和個人貼文都只能代表它們自己的觀點；摘要沒寫結論，就不要替當事人補一個。",
+      "threads": [
+        "human-role",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "LessWrong（Knuth 談 Claude 與程式設計）",
+          "href": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        },
+        {
+          "title": "Ask HN：我感到過勞了",
+          "href": "https://news.ycombinator.com/item?id=50808749"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "🛠️",
+      "headline": "GitHub 把 Copilot Fusion 寫成自家程式碼代理模型：官方稱評比第一、成本三分之一，是廠商自評",
+      "analysis": "GitHub 官方部落格宣布推出 Copilot Fusion，號稱在程式碼代理評比中名列第一，推理成本僅為同級競品的三分之一；HN 142 讚、93 則留言。新舊比較寫，此前主流程式碼代理多倚賴第三方或通用模型，GitHub 這次推出自家訓練、專門針對程式碼代理任務優化的模型。不過庫裡 10/29 已記過 Copilot Fusion：當時是變更紀錄，寫成自動替每個提示挑模型、Cascade 先便宜後升級，GitHub 自報每任務成本約一半。兩篇網址不同、產品名相同，本日是不是新模型，待確認。同日 Cloudflare 開發者變更日誌宣布統一命令列工具 `cf` 達 1.0 全面可用（GA），把過去分散在 wrangler 等工具的操作收斂成單一介面；HN 26 讚、0 則留言。",
+      "view": "我覺得 Copilot Fusion 這則的重點不是「第一」，而是 GitHub 開始強調自家模型。但「第一」和「三分之一」都是官方說法，而且產品名 10 月底就出現過，先寫成同一產品的新一篇部落格，等有更多資訊再判斷是不是新模型。",
+      "lesson": "看到熟悉的產品名，先回頭找舊紀錄比對網址和說法。廠商的排名與成本數字一律標「官方稱」。",
+      "threads": [
+        "agent-infra",
+        "model-price"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Blog（Copilot Fusion）",
+          "href": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        },
+        {
+          "title": "Cloudflare 變更日誌（cf CLI 1.0 GA）",
+          "href": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "⚡",
+      "headline": "核三再運轉計畫過關、核二接著提計畫；同日外資單日賣超 249 億",
+      "analysis": "商周寫台灣核電重啟有新進展：核三廠再運轉計畫已通過審查過關，核二廠的重啟計畫也將接續提出，並把它寫成台灣應對 AI 時代用電需求的能源政策一步。摘要沒有寫是哪個機關審查通過。這接在 12/01 天下「廢除非核家園公投過關後，核二、核三重啟成為可能」之後；今天是計畫層級的進展，不是已經併網發電，三原則內容仍未展開。同一天商周另一篇寫台股本週出現逾千點震盪，外資單日賣超 249 億元，並從 0050、00981A 等熱門 ETF 大舉提款；摘要沒有寫是哪一天的單日數字。",
+      "view": "我覺得核電這則值得留下的是「計畫過關」這個層級：比 12/01 的「成為可能」往前一步，但離實際發電還有距離。外資賣超是一天的資金流向，不要和核電政策寫成因果。",
+      "lesson": "政策新聞先分清楚是公投、計畫、核准還是實際運轉。市場單日數字要標是哪一天，摘要沒寫就不要補。",
+      "threads": [
+        "tw-macro",
+        "dc-power"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（核三再運轉計畫過關）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JaVJRWHNiMTlyR0ZQeEZmN2l3TXVZc3M0S2VGLTVPVy1VWG9yUWhTTTQ5bHZPeV9CZlZMTTMzMkI4VWNpTFFNa0NDOW5qVDM5Zno5YTF3OVUtRmE0RzQtcjl3?oc=5"
+        },
+        {
+          "title": "商業週刊+（外資賣超 249 億）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzWFVIY3l3S3ZXRTdhNEotd3dEY3FrakFqWkVmT190YVh4ODczSDk4QjVZSmhRWkFXZFZQTmpyQWdmZmZSQWRuT2JKYm1uWkQzaEVQYThGSHZGQ3l6RTZuZmpn?oc=5"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "花蓮驗票 2 天查了 111 個票箱、多次異常：結果暫緩確定，還不是翻盤",
+      "analysis": "花蓮縣長選舉驗票作業歷時 2 天，完成 111 個票箱查驗，過程中多次爆出異常，候選人張峻深夜發聲表達對結果的擔憂。摘要說此案與雲林縣長驗票爭議並列，選舉結果暫緩確定，但沒有寫最終歸屬。這接在 12/05 花蓮驗票首日（票數與票袋數量不符、張峻得票增加）和 12/06 花蓮「5 處同票」之後；昨天 12/08 記的是雲林驗票首日 81 個票匭、兩邊說法不一。同日天下寫九合一落幕後 2028 總統大選布局：國民黨出現盧秀燕與侯友宜結盟態勢、民進黨聚焦陳其邁內閣、民眾黨握有籌碼，這是報導分析，不是已宣布參選。另一則翁曉玲就行政院 11 度不副署告發瀆職，卓榮泰反擊立院違憲決議破壞國家財政，可對照 12/06 卓榮泰稱第 11 次不副署。",
+      "view": "我覺得花蓮今天的新資訊是「2 天、111 個票箱、多次異常」，以及「結果暫緩確定」。異常不等於翻盤，兩邊都不要替它下結論。2028 布局和不副署告發是另外兩條線，分開記。",
+      "lesson": "驗票新聞記查了多少、發現什麼、結果是否確定；「異常」不要寫成「結果改變」。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（花蓮縣長選舉重新計票）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zSjRkVU83ZXhTZ0ZTaTc2RnVoZTgyakZMZGc4WDVkQVZoNVRUR2xTMEYweTZXMXZROUNvR2QwUlMxRHBfWXpTdWpPTzFLRFRyZURCY0RodTRvRmxuVnlz?oc=5"
+        },
+        {
+          "title": "天下雜誌（2028 總統大選布局）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1peG1BbFZCRV9HZkFYTk9nSnJxX2dDRUx0Z3k2U2RlRlZxV2lSS3pNM1lvSEQtV05GRzQxdmptWDN3OXF0WXpBWVlMMTFCdw?oc=5"
+        },
+        {
+          "title": "Google News（翁曉玲告發瀆職、卓榮泰反擊）",
+          "href": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sWmdOYjdWcTZmTUEzemw5TXZVX2pMYWZnSnJtWG1MS2lmZ1hSYWg2UUJyMWpCekcxNzNjZmUtN1VHNzJpUlVocdIBTEFVX3lxTE4yaDQzelNybnlBbXBwem1RMEhoeUtDUGs4djNhcEV2YXh5UmVrWlRYMXJjemlBc0JhWDFiMk1tX2NwOHp3NW41R0xicHg?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-08",
+          "id": "i5"
+        }
+      ]
+    }
+  ]
+}
