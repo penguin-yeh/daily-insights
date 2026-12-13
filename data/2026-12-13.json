@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-13",
+  "label": "12/13（日）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-13.html",
+  "verdict": "今天資安有三則：oss-security 揭露 MediaTek Wi-Fi AP 驅動程式多項漏洞，包括 WPA2/WPA3 認證繞過、SAE 金鑰可被還原與 pre-auth DoS；Home Assistant 2026.12.2 緊急安全更新，標題寫「疑與」Python orjson 尚未修補的漏洞有關；GitHub 公布 2026 年 5 月資安事件的完整調查結果，但摘要沒有摘錄原因與範圍。三則都只記公告與影響描述，不寫利用步驟。Cloudflare 說主流瀏覽器將於 2027 年 3 月起拒絕使用 P-256 的 CA 金鑰，這是憑證遷移死線；同一家也開源了 Rust 推論引擎 Infire。Slack 公開內部代號 Speck，把規劃、寫程式、審查、合併、監控放進 Slack code channel。WSJ 報導 OpenAI 營收成長明顯放緩。Meta 捐 Velox 給 Linux Foundation 是 12/08 同文，只續列。台灣方面，盧秀燕被寫成國民黨主席並傳布局 2028；花蓮驗票結束，張峻陣營指爭議票逾 2 千張並將提選舉無效之訴；「核安三原則」受到質疑，但內容仍未列出。12/10–12/12 沒有每日筆記，也沒有 daily-news 頁面。（以上是我的分析觀點。）",
+  "learned": "標題裡的「疑與」要保留，不要寫成已確認的因果。遷移死線和「已被破解」是兩件事。中間缺的日子照實記缺，不要補寫。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🛡️",
+      "headline": "MediaTek 驅動程式漏洞與 Home Assistant 緊急更新：一則是公告，一則標題寫「疑與」",
+      "analysis": "oss-security 郵件清單公告揭露 MediaTek Wi-Fi 存取點驅動程式存在多項嚴重漏洞，包括 WPA2/WPA3 認證繞過、SAE（Dragonfly）交握金鑰可被還原，以及認證前阻斷服務，影響使用該晶片組的路由器與嵌入式裝置；HN 258 讚、64 則留言。摘要沒有列 CVE 編號、受影響版本或修補狀態。另一則是 Home Assistant 釋出 2026.12.2 緊急安全更新，標題寫「疑與」Python orjson 函式庫漏洞有關，討論串引用 LWN 與 Trail of Bits 的文章，指 orjson 有尚未修補的嚴重漏洞；HN 133 讚、117 則留言。GitHub 則公布 2026 年 5 月資安事件的完整調查結果，摘要說說明了根本原因、影響範圍與改善措施，但沒有摘錄內容。",
+      "view": "我覺得今天三則資安新聞的可信度層級不同：MediaTek 是郵件清單公告，Home Assistant 與 orjson 的關聯用了「疑與」，GitHub 的事後報告有內容但摘要沒寫出來。記錄時把這三層分開，細節不夠就不要補。",
+      "lesson": "公告、推測和事後報告要分開記；「疑與」不要改成「因為」。漏洞新聞只記影響描述，不寫利用步驟。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "oss-security（MediaTek AP 驅動程式漏洞）",
+          "href": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+        },
+        {
+          "title": "Home Assistant 2026.12.2 緊急安全更新",
+          "href": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+        },
+        {
+          "title": "GitHub（2026 年 5 月資安事件調查結果）",
+          "href": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-09",
+          "id": "i1"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "icon": "🔐",
+      "headline": "Cloudflare 說瀏覽器 2027 年 3 月起拒絕 P-256 CA 金鑰：這是遷移死線，不是破解消息",
+      "analysis": "Cloudflare 部落格〈搶在死線之前：Cloudflare 升級客戶網域的密碼學〉指出，近期披露的密碼學弱點正加速後量子密碼遷移，主流瀏覽器將於 2027 年 3 月起開始拒絕使用 P-256 憑證金鑰（CA keys），並列出網站管理者現在可以採取的步驟。新舊比較寫瀏覽器將強制淘汰 P-256 CA 金鑰、轉向後量子演算法。這可以對照 12/04 Cloudflare 把全面後量子期限從 2029 提前到 2027，以及 12/08 以訃聞形式寫的 P-256 文章——後者是文章形式，不是官方宣布已被破解，仍待確認。今天這篇談的是憑證金鑰的汰換時程。",
+      "view": "我覺得今天值得留下的是一個具體日期：2027 年 3 月。它和前幾天 P-256 的討論有關，但性質不同：一個是對曲線安全性的觀點，一個是瀏覽器對憑證金鑰的接受期限。不要把兩者合成「P-256 已經不安全」。",
+      "lesson": "看到 P-256 先分清楚是安全性討論，還是憑證或產品的遷移期限。日期和主詞（誰拒絕、拒絕什麼）要一起記。",
+      "threads": [
+        "platform-sec",
+        "ai-verification"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare Blog（搶在死線之前）",
+          "href": "https://blog.cloudflare.com/pq-your-domain/"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-08",
+          "id": "i2"
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "icon": "💬",
+      "headline": "Slack 的 Speck 把整段開發流程放進 code channel；Cloudflare 則開源推論引擎 Infire",
+      "analysis": "Slack 工程團隊描述內部代號「Speck」的工作模式：任務從一則 Slack 訊息開始，規劃、撰寫程式、程式碼審查、合併與上線監控，都在專屬的 code channel 中由 AI 代理與工程師協作完成。重點是把開發流程整合進既有溝通工具，而不是要求工程師改用獨立的代理介面；摘要沒有寫是否對外開放。另一則是 Cloudflare 以 Rust 打造的推論引擎 Infire，採用透過 RDMA 的拆解式預填架構，在 Kimi K2.7 Code 上較 SGLang 快最多 44%，並已開源作為參考實作。「最多 44%」是 Cloudflare 自己的測試。Meta 將 Velox 捐給 Linux Foundation 與 12/08 同一網址，本日只續列。",
+      "view": "我覺得 Speck 值得留下的是「把代理搬到工作所在的地方」，而不是某個新模型。它目前看起來是 Slack 內部做法。Infire 的 44% 要標成廠商自評，而且只在一個模型上比較。",
+      "lesson": "內部工具公開介紹時，先確認有沒有對外開放。效能比較要寫出比較對象、模型和是否為自測。",
+      "threads": [
+        "agent-infra",
+        "review-merge"
+      ],
+      "sources": [
+        {
+          "title": "Slack Engineering（Speck）",
+          "href": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/"
+        },
+        {
+          "title": "Cloudflare Blog（開源 Infire）",
+          "href": "https://blog.cloudflare.com/open-sourcing-infire/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "📉",
+      "headline": "WSJ 報導 OpenAI 營收成長明顯放緩：摘要沒有數字，獲利被寫成仰賴新模型",
+      "analysis": "華爾街日報報導指出，OpenAI 的財務數字顯示營收成長明顯放緩，公司未來獲利高度仰賴尚未推出的新模型能否如期上市並帶動需求；HN 75 讚、44 則留言。摘要沒有列出營收金額或成長率，不要自行補。延伸閱讀另有 Stripe 部落格刊出的 OpenRouter 分析，統計 2025 年 12 月到 2026 年 11 月間處理的 3.13 千兆 token 與 2090 億次請求；這是延伸閱讀，不是本日 Top。",
+      "view": "我覺得這則要保留「明顯放緩」這個描述和「仰賴新模型」這個判斷，兩者都來自 WSJ 報導的轉述。沒有數字就不能寫成某個百分比。OpenRouter 的用量是另一個角度，可以並記，但要標明是延伸閱讀。",
+      "lesson": "財務新聞沒有數字時，只記方向和來源，不要補數字。延伸閱讀的數據要標層級。",
+      "threads": [
+        "ai-capital",
+        "model-price"
+      ],
+      "sources": [
+        {
+          "title": "WSJ（OpenAI 營收成長放緩）",
+          "href": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        },
+        {
+          "title": "Hacker News 討論（WSJ：OpenAI 財報）",
+          "href": "https://news.ycombinator.com/item?id=50869544"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🗳️",
+      "headline": "花蓮驗票結束，張峻陣營指爭議票逾 2 千張並將提選舉無效之訴；盧秀燕則傳布局 2028",
+      "analysis": "花蓮縣長選舉驗票結束、靜待法院公布結果。落敗的張峻陣營指控爭議票數逾 2 千張，且選務作業存在 4 項嚴重問題，律師團確定將提起選舉無效之訴；摘要沒有列出那 4 項問題。這接在 12/09 花蓮驗票 2 天完成 111 個票箱、多次異常之後，現在進入訴訟階段，但不是結果已被改變。另一則寫盧秀燕近期密集拜會黨內大咖，外界解讀她正布局爭取 2028 總統提名，本日摘要稱她為「國民黨主席」；庫裡 12/06 記的黨主席是鄭麗文，何時交接本日沒寫，待確認。核電方面，評論文章說行政院修法訂出「核安三原則」作為重啟依據，但受到質疑；摘要仍未列出三原則內容，先前的待確認不結清。",
+      "view": "我覺得花蓮今天的新階段是「驗票結束、將提選舉無效之訴」，而不是結果翻轉。盧秀燕的職稱和先前紀錄不一致，先並記並標待確認。核安三原則有了名稱，但內容還沒被摘要寫出來。",
+      "lesson": "選務爭議進入訴訟，不等於結果改變。同一職位在不同日子出現不同人名時，兩邊都記，不要自行判斷誰接任。",
+      "threads": [
+        "tw-election",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "Google News（張峻陣營將提花蓮縣長選舉無效之訴）",
+          "href": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlWFg2YlhDN3BtTDB2TnFYSG1VcVdyWjV5ZEtpRHhtcGEtU1VxQWNPb0VUellPakptdzNsQTBNSEpnT0o3bDJWN3IyQ1FnbnBYQjI0eHN2NzdtRHdxWF9N?oc=5"
+        },
+        {
+          "title": "Google News（盧秀燕訪藍營大咖）",
+          "href": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfWk1KWXhVZWl1OTJpRTNRMWRrbEVGYThsdlR5dzRYbVJBaWNFa0l3YnV1dkpEYW5PNG9mQ1pxa3ROM3BrREgwdGN4blo3eURD0gFWQVVfeXFMTm1PeFZxVnhCRzRpNzBIdlVaT0dxUU9CQ0d6M3JYMkRBQW8wSUNtNWd0UG5zTEg5emtPVXVGa1BSVnNvdWplampIMjBuLWlJZE9pV3ZoYXc?oc=5"
+        },
+        {
+          "title": "Google News（核安三原則是廢話或底線？）",
+          "href": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yRFBGN29ocmpObGRiV0NkWUpycWlmZ0t4T3RYZXNFX2plcmVzeTlGazdRNE1tQVZxT0pyUjdTZjByUVRQTUE5VS1DclpuazNOSmhZMg?oc=5"
+        }
+      ],
+      "related": [
+        {
+          "date": "2026-12-09",
+          "id": "i5"
+        }
+      ]
+    }
+  ]
+}
