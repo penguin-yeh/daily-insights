@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-14",
+  "label": "12/14（一）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-14.html",
+  "verdict": "今天 HN 上的 Azure 全球性服務中斷，討論聚焦企業過度依賴單一雲端供應商的風險；摘要沒有寫原因、時長或影響範圍。OpenAI 發表 GPT-6.3 Astra，標榜可連續自主運作超過 24 小時，被寫成挑戰 Anthropic 在自主代理市場的領先，這是廠商宣稱加上報導描述。AI 成本方面，TechNews 分析單位運算成本下降，但企業用量暴增 4.5 倍，總支出不減反增，「分層路由」被點為控管成本的關鍵。亞馬遜計畫明年底對外銷售自研 Trainium。Cloudflare 開源 Infire 與 Meta 捐 Velox 是前幾日同文，只續列。財經方面，商周 12/10 稿寫聯準會升息 1 碼、明年恐再升 3 碼；范斯在 G20 前宣告「全球化時代結束了」；台灣平均月薪近 5 萬、中位數不到 4 萬。（以上是我的分析觀點。）",
+  "learned": "服務中斷新聞若沒寫原因與時長，就只記「發生了」和討論焦點。「標榜」和「領先」要分清楚是誰說的。標題的「腰斬」和正文的「持續走低」強度不同，引用時要註明。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "☁️",
+      "headline": "Azure 全球性服務中斷：摘要只寫了中斷本身，原因、時長和影響範圍都沒有",
+      "analysis": "Hacker News 上一則〈Global Azure Outage〉指向微軟 Azure 狀態頁，寫微軟 Azure 發生全球性服務中斷；HN 144 讚、27 則留言。討論串聚焦於企業過度依賴單一雲端供應商所帶來的風險，以及雲端韌性與多雲備援。摘要沒有寫中斷原因、持續多久、影響哪些服務，或是否已經恢復。同一天的延伸閱讀另有 GitHub 11 月可用性報告，寫 11 月共 5 起導致服務降級的事故；GitHub 5 月資安事件的調查結果則是 12/13 已記的 Top，今天只在延伸閱讀重掛。",
+      "view": "我覺得今天該留下的是「Azure 發生全球性中斷」和「單一雲端依賴」這個討論焦點。細節不足時，不要把它寫成某個原因造成，也不要補持續時間。",
+      "lesson": "雲端中斷先記是哪家、範圍描述和來源；原因與時長沒寫就留白。",
+      "threads": [
+        "platform-sec"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News（Global Azure Outage）",
+          "href": "https://news.ycombinator.com/item?id=50880412"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i2",
+      "icon": "🤖",
+      "headline": "OpenAI 發表 GPT-6.3 Astra：標榜自主運作超過 24 小時，挑戰 Anthropic 是報導的描述",
+      "analysis": "TechNews 報導 OpenAI 發布旗艦模型新版本 GPT-6.3 Astra，標榜能自主運作超過一天不中斷，被視為正面迎戰 Anthropic 在自主代理（agentic AI）市場領先地位的關鍵一步。新舊比較寫，既有模型多半需要頻繁人工介入或只能短時間自主執行，GPT-6.3 Astra 則標榜可連續自主運作超過 24 小時。庫裡 11/18 記過 GPT-6.2 Astra 發布。同一天 TechNews 另一篇寫亞馬遜計畫明年底起對外銷售自研 AI 晶片 Trainium，從輝達 GPU 的大買家轉為晶片賣家；這是計畫，不是已開賣。Cloudflare 開源 Rust 推論引擎 Infire 與 12/13 同一網址，本日只續列。",
+      "view": "我覺得 GPT-6.3 Astra 值得留下的是「長時間自主運作」這個賣點，但「標榜」表示這是 OpenAI 自己的說法，摘要也沒有給測試條件。「Anthropic 領先」是報導的判斷，不是雙方的說法。",
+      "lesson": "模型發布新聞先分清楚廠商宣稱、報導判斷和實測結果；沒有測試條件的能力描述不要寫成已驗證。",
+      "threads": [
+        "agent-infra",
+        "model-price"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（OpenAI 發表 GPT-6.3 Astra）",
+          "href": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/"
+        },
+        {
+          "title": "TechNews（亞馬遜明年底開賣 Trainium）",
+          "href": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "💸",
+      "headline": "AI 單價下降、用量暴增 4.5 倍：企業總支出反而上升，分層路由被點為控管關鍵",
+      "analysis": "TechNews 一篇產業分析指出，雖然每單位 AI 運算成本持續走低，企業實際支出卻因用量暴增 4.5 倍而不減反增，形成所謂的「成本反彈」。標題寫「AI 單價腰斬」，正文寫「持續走低」。報導點出「分層路由」，也就是依任務複雜度分配不同等級模型：簡單查詢導向便宜模型，複雜任務才交給高階模型，正成為企業控管 AI 支出的關鍵策略。庫裡 11/07 已記過一種分層路由做法：小模型先判斷、拿不準再升級。另一則 sid.ai 研究報告稱，生成式 AI 每 15 天產出的文字量就相當於整個公開網際網路的規模；HN 303 讚、219 則留言。",
+      "view": "我覺得這則的重點是單價和總支出可以往不同方向走。4.5 倍是用量，不是支出增幅，不要互相代換。分層路由是報導推薦的策略，不是某一家公司公布的成果。",
+      "lesson": "成本新聞要分清單價、用量和總支出三個數字；標題用詞比正文強烈時，引用正文並註明標題。",
+      "threads": [
+        "ai-pricing",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "TechNews（AI 單價腰斬、用量暴增 4.5 倍）",
+          "href": "https://finance.technews.tw/2026/12/13/ai-cost-myth/"
+        },
+        {
+          "title": "Hacker News（AI 每 15 天寫出相當於公開網際網路的文字量）",
+          "href": "https://news.ycombinator.com/item?id=50879862"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "🏦",
+      "headline": "商周 12/10 稿：聯準會升息 1 碼、明年恐再升 3 碼；台灣薪資中位數不到 4 萬",
+      "analysis": "商業週刊報導，聯準會不顧川普施壓升息 1 碼，且預告明年恐再升 3 碼，顯示美國貨幣政策仍以抗通膨為優先；標題問台灣央行會不會跟進。稿件日期是 2026-12-10，「恐」是推測用語。另一篇商周整理台灣最新薪資統計：全體受僱員工平均月薪逼近 5 萬元，但中位數不到 4 萬元，落差被寫成高薪族群拉高平均值、多數受僱者實際所得偏低。天下則報導「新青安」房貸優惠意外引爆預售屋解約潮。張忠謀談台積電美國廠成本比台灣高一倍，與 12/13 同一網址，本日只續列。",
+      "view": "我覺得利率這則要保留稿件日期 12/10，因為它今天才進 Top。明年「恐」再升 3 碼是預告加上推測，不是已決定的路徑。薪資的平均數和中位數要一起記，單看平均會高估多數人的所得。",
+      "lesson": "舊稿今天才上榜時，寫出稿件日期。平均和中位數並列時，兩個都記。",
+      "threads": [
+        "tw-macro",
+        "ai-capital"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（聯準會升息 1 碼）",
+          "href": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNd1hTSDVVN0tPcWFuLUt2RlNlZFJlVW9DaEZYM3hvV0Z3TGlESjFYU0wwNzl3cm9oQWk4YmhGNTJ3U2g5TEhaNVVhMnlsdjRKMmxNY3BzWkR1VjVlNUJXMllR?oc=5"
+        },
+        {
+          "title": "商業週刊+（台灣薪資平均與中位數）",
+          "href": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PSHp0TW9rR3hseG1weWhOUEFDbUFFLV9oeFlnSXlqb2hiRmJoOW13czRnc1dNMzd1TWRRM0s0OW1DV29EVzVWRnI5NGdqaXg5OVd0MUZHWmRIcVJKbGlSeHdIY1E3UQ?oc=5"
+        },
+        {
+          "title": "天下雜誌（新青安與預售屋解約潮）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLV3RoaHV0OGFRb1pLVFVfMktnZnpiQ2dqSHhTaGExXzd4dGZuN1pFWDZfbll2MDJxbkFjRzY0Q0dzNm9vVUFXajlmVHJGQQ?oc=5"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🌐",
+      "headline": "范斯在 G20 前宣告「全球化時代結束了」：這是政治談話，摘要沒有具體政策",
+      "analysis": "美國副總統范斯在 G20 峰會前夕向全球企業喊話，宣告「全球化時代結束了」，並特別點名讚揚 IBM 執行長。報導認為此發言是美國政府對跨國供應鏈與產業政策立場的再確認，牽動全球企業布局方向。摘要沒有摘錄具體政策或措施。同日另有以色列新總理被寫成改採較隱性的手段因應伊朗，以及塞爾維亞軍工廠爆炸造成 11 人死亡、1770 人受傷的報導。",
+      "view": "我覺得這句話值得記，但只能記成范斯的談話。它對供應鏈的影響是報導的解讀，不要寫成已公布的政策。",
+      "lesson": "政治談話先記誰說、在什麼場合說；影響是解讀時要標明是報導的看法。",
+      "threads": [
+        "semi-capacity",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "Google News（范斯宣告全球化時代結束）",
+          "href": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQZDFqeGlfbGZ2QmtWWm9malZDZ0hnQmJULTI2ZENuRDJyYk42bHR5eklnbk1KSGEyUWRnOUV2TUp2Qmh5MVk1TnliY0FHcmZGc0Z3cFhSWDlNa3BtSi1aaXk5aTVNYkpxRWpCUkJRUTNZenFUa3cwQmdLdG5kaFNlaWYtdmRBQW1heVllbTFGNGt4bkZzQm9oeEwyX2NnNlBpUUoyX3pDa3ZNcER5UmZ1NkZ2bWZIT0JaMml4SmdpTGFxaW15QmdRSDRURTFhZnpRaElqaFBEckRzcTN0QTdQTXNELU00VGlkN3JCd1l0TWlWSXhOM0dNNGpqc3lnSnZOaUJXOXRENElFa3lGRGNSU1VqUDA3ZGlrUExNM3JvOFBOeU9iTk50a2R6M09hUWo2Y3kxU1lzN1oxdUFRX3diSzlUNjhVakFfSmJtV2ZpNTVFdERSd3A2aXlwYmtIbHh3VEJvaWdmTmdqWDJrck9ob2ZxMUNZSWNxRmx1clI4aFRuMnlQVWl5QmdzN2I2Q0F2dVVVNHJrUlBLTmJyMHlfWDhUMTZpRHBOLVdWOEp4NlllZGFmaTFfcEJVVWh3aG5idHRoTUlqRkcwRFR4bXc4?oc=5"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
