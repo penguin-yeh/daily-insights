@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-15",
+  "label": "12/15（二）",
+  "news_url": "https://penguin-yeh.github.io/daily-news/2026-12-15.html",
+  "verdict": "今天 HN 最熱的是 OpenAI 的「Skydive」頁面（925 讚、869 則留言），Google 的「Gemini Agent」也上了前段；兩者摘要都只有官方介紹頁，產品內容沒寫，定位討論多是推測。工程部落格這邊，Grad 用生產紀錄後訓練小模型、作者稱勝過前沿模型，Pragmatic Engineer 則報導前沿模型商以時薪 150–250 美元找工程師審查 AI 輸出。Cloudflare Artifacts 正式 GA，官方稱三個月擴到 4,000 萬個 repo。Slack Speck、Cloudflare Infire 與 GitHub 5 月資安事件檢討都是 12/13 同一篇，只續列。財經方面，台灣央行連 10 凍可能結束、學者估升半碼，台積電成熟製程「傳」漲價；G20 邁阿密川習同框，美方官員稱晚宴料不談輝達案。雲林驗票落幕，劉建國勝選確定。（以上是我的分析觀點。）",
+  "learned": "只有官方介紹頁的發布，記「有發布、討論多熱」，不要替它補功能。重複出現的同一篇文章，即使今天排名更高也只是續列。學者預估、傳聞與官方決定要分開標。",
+  "insights": [
+    {
+      "id": "i1",
+      "icon": "🪂",
+      "headline": "OpenAI Skydive 與 Google Gemini Agent 同日上 HN：兩者都只有官方介紹頁，產品細節要等原文",
+      "analysis": "OpenAI 官網發布名為「Skydive」的新專案頁面，在 Hacker News 拿下 925 讚、869 則留言，是本輪討論度最高的單一貼文；摘要說原始頁面著墨不多，留言多在推測它對 OpenAI 產品線與代理生態的定位。Google 也上線「Gemini Agent」介紹頁，HN 369 讚、200 則留言，留言聚焦與 OpenAI、Anthropic 代理產品的比較。TechNews 另寫 Gemini agent 是新的個人 AI 助理，運作邏輯與 Meta 的 Muse 相近，並被寫成直接對標 Muse。Slack 工程團隊的 Speck（把規劃到監控的開發流程留在 Slack 程式碼頻道）是 12/13 已記的同一篇，本日續列。",
+      "view": "我覺得今天能確定的只有「兩家都發了代理相關頁面，而且開發者很在意」。Skydive 是什麼、Gemini Agent 能做到哪裡，摘要都沒寫，討論熱度不等於產品能力。",
+      "lesson": "只有官方介紹頁的發布，先記名稱、來源和討論量；功能和定位等原文或後續報導再補。",
+      "threads": [
+        "agent-infra",
+        "model-price"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News（Skydive）",
+          "href": "https://news.ycombinator.com/item?id=50895017"
+        },
+        {
+          "title": "Hacker News（Gemini Agent）",
+          "href": "https://news.ycombinator.com/item?id=50893169"
+        },
+        {
+          "title": "TechNews（Gemini agent 挑戰 Muse）",
+          "href": "https://technews.tw/2026/12/15/google-introduces-the-new-gemini-agent/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i2",
+      "icon": "🧪",
+      "headline": "Grad 用生產紀錄訓練小模型、工程師時薪 150–250 美元審 AI：減少依賴前沿模型，同時也在替它出力",
+      "analysis": "Show HN 的 Grad 是開源後訓練工具，讓開發者用約六個月的匿名化正式環境紀錄，搭配預先調好的訓練食譜，對 5 億到 40 億參數的小型開源模型做後訓練。作者表示這些小模型在範圍明確的任務上勝過原本用的大型模型（文中稱 Astra 與 Fable），也能減少把內部資料送給大型模型供應商；摘要沒有測試數字。同一天 The Pragmatic Engineer 報導，Mercor、G2i、Turing、micro1 等公司以時薪 150 到 250 美元、全遠端招募有知名開源貢獻的工程師，審查與標註 AI 程式碼輸出。daily-news 的評語把這兩則對照：開發者一邊想「去前沿模型化」，一邊又是前沿模型進步最仰賴的人力。Cloudflare 開源 Infire 推論引擎是 12/13 已記的同一篇，本日續列。",
+      "view": "我覺得這組對照有意思，但「勝過前沿模型」是 Grad 作者自己的說法，沒有測試條件；「走向主流」則是報導的判斷。兩件事可以並列，不要寫成已經成形的趨勢。",
+      "lesson": "作者自評的效能比較要標明是自評；趨勢判斷是評語時，寫出是誰的評語。",
+      "threads": [
+        "model-price",
+        "human-role"
+      ],
+      "sources": [
+        {
+          "title": "Hacker News（Show HN: Grad）",
+          "href": "https://news.ycombinator.com/item?id=50893397"
+        },
+        {
+          "title": "The Pragmatic Engineer（時薪 150–250 美元訓練 AI）",
+          "href": "https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i3",
+      "icon": "🗂️",
+      "headline": "Cloudflare Artifacts 三個月擴到 4,000 萬 repo 並開放免費；GitHub 5 月事件檢討今天進 Top，但仍是 12/13 那一篇",
+      "analysis": "Cloudflare 宣布 Git 代管服務 Cloudflare Artifacts 正式 GA 並開放免費方案，文章說三個月內擴展到超過 4,000 萬個儲存庫，並分享擴張過程的基礎設施教訓；摘要把它寫成與 GitHub、GitLab 更直接競爭，這是摘要的判斷。GitHub〈Update on the May 2026 GitHub security incident〉今天排進 Top，但與 12/13 是同一網址，摘要只多了「距事件超過半年」的描述，沒有新數字，因此是續列，不是新事件。Meta 工程部落格則分享一個實驗中的流程：用 AI 把內部隱私規範轉成可測試條件，再自動比對程式碼找隱私弱點；摘要沒有寫成效或誤報率。",
+      "view": "我覺得 Artifacts 的 4,000 萬是 Cloudflare 自己公布的規模數字，可以記，但要標明出處。GitHub 那篇今天排名更前面，不代表有新內容，續列就好。",
+      "lesson": "同一網址再次上榜時，先比對有沒有新數字或新進展；沒有就標續列，不另立事件。",
+      "threads": [
+        "platform-sec",
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "The Cloudflare Blog（Artifacts 擴展到 4,000 萬 repo）",
+          "href": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
+        },
+        {
+          "title": "The GitHub Blog（May 2026 security incident 更新）",
+          "href": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        },
+        {
+          "title": "Engineering at Meta（AI 輔助隱私弱點偵測）",
+          "href": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i4",
+      "icon": "🏦",
+      "headline": "央行連 10 凍可能結束：升半碼是學者預估，台積電成熟製程漲價 1 成是「傳」",
+      "analysis": "中央社（經商周）報導，台灣央行利率已連續凍結 10 次，市場關注這次是否終結，學者預估可能升息半碼，但研判房市信用管制短期內難鬆綁。庫裡 12/14 記了聯準會升息 1 碼、明年恐再升 3 碼，11/17 記了央行總裁說 12 月是否升息看三個因素。經濟日報（經商周）寫台積電成熟製程傳調漲約一成、IC 設計跟進，標題用「傳」。天下則引華爾街分析師警告，美股真正止跌反彈前恐怕得先經歷一波更劇烈的洗盤，摘要沒寫是哪家機構。",
+      "view": "我覺得這三則都還不是定案：升半碼是學者猜、漲價是傳聞、洗盤是分析師警告。記的時候把「誰說的」放在數字前面，等央行實際決議再對照。",
+      "lesson": "利率新聞分清楚央行決定、學者預估和市場傳聞；漲價消息標題有「傳」字就記成傳聞。",
+      "threads": [
+        "tw-macro",
+        "semi-capacity"
+      ],
+      "sources": [
+        {
+          "title": "商業週刊+（央行連 10 凍將終結？）",
+          "href": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMRGxpOG02MDkydXhSXzgzLUNkX2NSSjFXY1hNOXQ5dTZTR0pNb1R4RTNKa3MzaHlQckdISDVZZ2lHd2U2Z2NlbThUWGdzYzczMnBscm10NGxwbXphT2JzUXZ3REdldw?oc=5"
+        },
+        {
+          "title": "商業週刊+（台積電成熟製程傳漲價 1 成）",
+          "href": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KMXc5TmppSVlTWUFOdTVTLVVhOTM3aXd4R0hsTjk0WmVxZzJrajRYb2ZlQkhyU0d6MXY5cUIxclJtdjUxYUhvSkNnUXViLWJVRnN0OVVaMGllT0d2anpaUlctNVF6dw?oc=5"
+        },
+        {
+          "title": "天下雜誌（美股反彈前可能先大洗盤）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KTU9Nc09MMU8zWTNZX0pNY2Y3QUdaRVJiTEl6eU0xLU9SU0VJMG8tU0hiU0ZQeU1VbmxrNU9uMFpQMXRPTV96VU1aUy12dw?oc=5"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i5",
+      "icon": "🌐",
+      "headline": "G20 邁阿密川習同框：美方說晚宴料不談輝達案，台積電與對台軍售只是市場關注",
+      "analysis": "自由時報報導，美國邁阿密主辦的 G20 峰會登場，川普與習近平同框，俄羅斯外長缺席領袖大合照；美方官員透露川習晚宴預料不會正式觸及輝達晶片議題，市場仍關注台積電與對台軍售是否成為私下角力焦點。中央社整理則寫這是川習第四度會面、試圖延續貿易休戰，並把「輝達醜聞」列為變數。天下另一篇寫甲骨文財報顯示，美國算力出口管制已開始反映在訂單上，但摘要沒寫少了多少。12/14 記過范斯在 G20 前說「全球化時代結束了」。",
+      "view": "我覺得今天兩篇對輝達議題的說法方向不同：一篇是美方官員說不談，一篇是整理稿說是變數。兩者並記，等會後聲明再看。台積電與對台軍售是市場關注，不是公布的議程。",
+      "lesson": "峰會前的「會談什麼」大多是官員透露或媒體整理，先記來源；會後聲明出來再對照。",
+      "threads": [
+        "semi-capacity",
+        "tw-macro"
+      ],
+      "sources": [
+        {
+          "title": "Google News（邁阿密 G20 峰會登場，川習晚宴料不談輝達案）",
+          "href": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82T0NkME5Wa2NDeWg3V2NnZmZSMjJuUG9hbFVfYU9DbkxtV1VCU1NTNm04NkJfZnFETFZEYWJCTVpTNHEzT2pNdFY0a3c0LWVPcXNvRHUxcFFwcEVCRzNIQWYxWUd6QdIBa0FVX3lxTE4zdVhaYTQyUERTUkhUSlZlXzBHMm1Kc3pDWEdLMEtkQ1FfY0pQY3JDNllYX2xVMm40MVh2Z3lNUEtvam1LQW0tclpzQzY2d3JOckZTdmtxQTNXRkhsN3ZfVlhPbkQ3SlhzdDZJ?oc=5"
+        },
+        {
+          "title": "商業週刊+（G20 川習四會 5 大議題）",
+          "href": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03M3FDTXB4bnRQSW5NeTU3eThsUXpuYkZ2VDBySFNFMVJYdGltVkdid0ViMEcwSHBfWXZnX1ZISDRQUDRDX0taNGxUR0pELTYzVjkzVHd5akhNM253Q0MxdGhoU2lkczI1MUNNYQ?oc=5"
+        },
+        {
+          "title": "天下雜誌（甲骨文財報與美國算力管制）",
+          "href": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kdEI2VGV6VFRRLTFPMFNHUHRNY084WDNFa3NrLTI1RmJOV2dhVW5xbkZMNUlVQlZ3d0hyTmNMQ3FRdHFmU01hVDQ0dlk0UQ?oc=5"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "i6",
+      "icon": "🗳️",
+      "headline": "雲林驗票落幕：劉建國勝選確定、張嘉郡不提訴訟；花蓮只在導言寫「差距縮小未翻盤」",
+      "analysis": "Yahoo 新聞報導，雲林縣長選舉重新計票完成，原本由國民黨長期執政的雲林確定由民進黨劉建國勝選接棒；張嘉郡表示接受結果、不會提起訴訟，劉建國深夜發文說將即刻展開交接。庫裡 11/29 記了 173 票之差、12/08 記了驗票首日雙方解讀不一。台灣社會綜合新聞的分區導言另寫花蓮驗票差距縮小、未翻盤，但 Top 條目沒有展開；12/13 記的是張峻陣營擬提選舉無效之訴。同區另有南韓媒體報導退役中校涉嫌把潛艦魚雷發射管走私到台灣、外傳與海鯤號有關，我國軍方尚未回應。",
+      "view": "我覺得雲林這條可以記成結果底定，因為落選方公開表示不提訴訟。花蓮今天只有導言一句，不夠改寫 12/13 的訴訟紀錄。雲林名冊與用餘票的下落今天沒提，也不能順手結清。",
+      "lesson": "選舉爭議結束要看兩個訊號：驗票結果和落選方是否放棄訴訟；只出現在導言的進展先不改寫既有紀錄。",
+      "threads": [
+        "tw-election"
+      ],
+      "sources": [
+        {
+          "title": "Google News（雲林驗票落幕，劉建國即刻上工）",
+          "href": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNOWdfZk52cm1tX1hQWXZKVDZUV2tURFVQLWRtLTFsN3ZQa0FJZDhFVzBNR1FPcFZFODNtcGYzQU0wQ0ZMM1ZyenlYZzZETUY1ODFUeHVqaVlOMTFoZEQ5TXk1c1BBYTlSd0ozQjBzZGJrNWZEVEVuSXFQWUgzdU0zaE9IQWYwS0F0Tzlrck80aFBsWmxRUW96U3N6OTVDTnpXYm5IcjAxMTZFVDJEa29DODd3LXdmeUdsLXp5LVpZSFRfT3MzM0hrTmZKN2hmdmhHZkhuREV6WnhUVnhKM05POEE0N2MtSk5RQ19qR0ZwQVl1X3ZObkxOWl9xajZvY3FaTGc2SVhfaURjeFd1Nkd5SnQxSFl3cmpBRUNiUzVnc1lLa0tGSHhBbmNxcUdlRnFGSkdLTEpXbjVIMFBocUlQLTAyRFhVWm4zcGJoYnE3RmFtZUcwYjRSMkI2eE9EZS1XdU00WVVrMzV6dExmQ1RtR2xrZDRKdnVmcm1wVzN6TjI1Q1BaVGZKeUw5ZjJ5NU9MZS1zWmZDc0NaVG9xRFh2QkNGdmRLeU1i?oc=5"
+        },
+        {
+          "title": "Google News（南韓媒體報導潛艦魚雷發射管走私）",
+          "href": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDYnlQWHJyR1E3cDV0aEVndzFzTGY4WG40eF8yY0ctNGw3aFBNSjI0R2lKYWJEU0xROXJIR1Z6YVNZSjJPaURYcDN5RFNkcGQ0ckHSAVdBVV95cUxPUTlDNi05NkpzcE5mRXRZal84MlY4aXNaYXdBdFFicEstT2FwSjZ2ZVBib0g2OEJwdF9mWTBTOGV2d2hpZlhGdE42SHEwSnB1eGpvU2pnTk0?oc=5"
+        }
+      ],
+      "related": []
+    }
+  ]
+}
